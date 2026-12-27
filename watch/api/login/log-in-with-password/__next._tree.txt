@@ -1,10 +1,10 @@
-:HL["/_next/static/chunks/397845p4xfazy.css","style"]
+:HL["/_next/static/chunks/1_pjk6t2fohfy.css","style"]
 :HL["/icons/present.png","image"]
 :HL["/icons/live.png","image"]
 :HL["/icons/watch.png","image"]
 :HL["/icons/teach.png","image"]
 :HL["/icons/display.png","image"]
-:HL["/icons/platform.svg","image"]
+:HL["/icons/platform.png","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"watch/api/login/log-in-with-password","s":["md","search.json","watch-api.json"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"j6OpAHKB6AkOIKl3r5FfH","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"wbr5oh_nck7Ns801ueiFy","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
