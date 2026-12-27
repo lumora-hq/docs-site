@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/0j7tjsks64-tz.css","style"]
+:HL["/_next/static/chunks/397845p4xfazy.css","style"]
 :HL["/icons/present.png","image"]
 :HL["/icons/live.png","image"]
 :HL["/icons/watch.png","image"]
@@ -7,4 +7,4 @@
 :HL["/icons/platform.svg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"platform/api/scim-users/change-user","s":["md","search.json","watch-api.json"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"yo1fnFTfUQpKSdBiKRcWR","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"j6OpAHKB6AkOIKl3r5FfH","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
