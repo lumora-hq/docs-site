@@ -8,11 +8,11 @@ Teach reads your handwriting on your own device. Nothing is sent anywhere, and t
 
 **Open it**
 
-Choose **More › Page › Turn Handwriting into Text**. Teach reads the whole page.
+Choose **More › Page › Turn Handwriting into Text**. Teach reads the words on the whole page and passes over the drawings.
 
-**Leave out the drawings**
+**Choose a part, if you like**
 
-If there is a drawing on the page, choose **Part of the Page** and draw a box round the words alone. Teach reads them much better that way. You can also draw round the words with **Select** before you open **More**.
+For some of the words only, or if a drawing was read as letters, choose **Part of the Page** and draw a box round the words. You can also draw round them with **Select** before you open **More**.
 
 **Correct it, then put it on the page**
 

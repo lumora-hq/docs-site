@@ -8,4 +8,4 @@
 :HL["/icons/platform.png","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"display/api/content/delete-asset","s":["md","search.json","watch-api.json"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"hDgi97JQuWmvXNdw_zz8Y","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"h_ISMdvXk0MZcGYi25gb_","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

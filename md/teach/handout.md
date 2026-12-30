@@ -12,7 +12,7 @@ Choose **More › Notebook › Make a Handout**, pick the pages and touch **Next
 
 **Check the words**
 
-Teach shows what it read from each page. Correct what was misread, above all on a page with a drawing, or type in what you said. The draft is made from these words and no others.
+Teach shows what it read from each page. Correct what was misread, or type in what you said. The draft is made from these words and no others.
 
 **Write the draft**
 
