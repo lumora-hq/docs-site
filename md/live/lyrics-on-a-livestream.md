@@ -47,11 +47,11 @@ While Present shows a slide, its words are in the source’s picture. They are o
 
 In **Set up › Scenes**, press **Add a scene…**. For **Shows**, choose your camera, call the scene something like Band and lyrics, and press **Add scene**.
 
-Then go to **Layers** at the right. Use **Add a layer** to put in Stream words. Live puts it small in a corner at first: change its place to **Full frame**. It has to be above the camera in the list: the top is drawn in front. Keep a scene with the camera alone too.
+Then go to **Layers** at the right. Use **Add a layer** to put in Stream words. If Present is sending, Live lays it over the whole picture. If its place says anything else, change it to **Full frame**. It has to be above the camera in the list: the top is drawn in front. Keep a scene with the camera alone too.
 
-**Not “Lower strap, for lyrics”**
+**If you started with Two cameras and lyrics**
 
-That place shows only the middle of the slide. The words from step 2 are at the bottom, so they would be cut off. The scene **Wide + lyrics**, which comes with the show **Two cameras and lyrics**, is set that way. If you use it, change its Lyrics layer to **Full frame** and its Lyrics source to Present’s NDI output.
+That show has the scene already: **Wide + lyrics**. In **Set up › Sources**, open its source **Lyrics** and, for **Picture**, pick Present’s NDI output. Live then says that the words may be cut off, because the scene is made for full slides. Press **Show at full frame**.
 
 **Use it in the service**
 
