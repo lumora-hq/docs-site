@@ -6,7 +6,7 @@ Teach is for handwritten notes, PDFs and whiteboards on an iPad, an iPhone or a 
 
 ## Start a notebook
 
-![Teach’s library on an iPad: a search field, the notebook used last at the left, six ways to start a new one at the right, then two folders and the other notebooks.](/shots/teach/library.webp)
+![Teach’s library on an iPad: a search field, the notebook used last at the left, six ways to start a new one at the right, then the folders and the other notebooks.](/shots/teach/library.webp)
 
 Under **Start With** there is a blank page, a blackboard, three points, a Bible passage, and a PDF or picture. **Your Templates** has pages you saved for using again. **New** starts with a blank page.
 
@@ -19,9 +19,26 @@ As the notebooks add up, [search, folders and favourites](/teach/library) keep t
 - **Add** puts in [text, a Bible passage, a picture, a cover, a link](/teach/on-the-page) or another page.
 - Rest at the end of a line, an arrow, a circle or a box, and it is tidied for you.
 
-On an iPad without a pencil, open **More** (the three dots) and switch on **Draw with a Finger**. [On an iPhone and a Mac](/teach/iphone-and-mac) a finger or the mouse draws from the start.
+On an iPad without a pencil, open **More** (the three dots), choose **View and Drawing** and switch on **Draw with Finger**. [On an iPhone and a Mac](/teach/iphone-and-mac) a finger or the mouse draws from the start.
 
 ![The pens in Teach: seven inks, six colours with a wheel for any other, and three thicknesses, over a crayon drawing of the ark and a rainbow.](/shots/teach/pens.webp)
+
+## Find the rest under More
+
+The three dots open **More**, which has six groups:
+
+| | |
+|---|---|
+| **Page** | Paper, templates, replay, covers, clear or delete the page |
+| **Notebook** | Rename, share, make a handout, slides from pages |
+| **Room** | Room preview, zoom, delay, Lumora Present |
+| **Only for You** | Notes, timer, recording |
+| **View and Drawing** | Hide the toolbars, thumbnails, drawing with a finger |
+| **Help** | These pages, and about Teach |
+
+![The More menu in Teach on an iPad, over a page of notes: Page, Notebook, Room, Only for You, View and Drawing, and Help, each with a few words about what is in it.](/shots/teach/more.webp)
+
+While the screen is locked, **Notebook** and **Help** are put away.
 
 ## Speak from it
 

@@ -4,15 +4,15 @@ Search, folders and favourites in the library, and what to do when there are two
 
 ## Search
 
-Type in the field at the top of the library. Teach looks through the titles, the typed text on the pages and your private notes. A result opens the notebook at the page where the words are.
+Type in the field at the top of the library. Teach looks through the titles, the typed text on the pages, your private notes and your handwriting. A result opens the notebook at the page where the words are.
 
-Handwriting isn’t searched.
+Handwriting is read on your own device, a little at a time, while no screen is connected. Teach says so if some of it hasn’t been read yet. Some languages can’t be read.
 
-![A search in Teach’s library: the word valley was typed, and under it are the pages where it is found, each with a small picture and the words around it.](/shots/teach/search.webp)
+![A search in Teach’s library: the word home was typed, and under it are the pages where it is found, each with a small picture and where the word is.](/shots/teach/search.webp)
 
 ## Folders
 
-Touch **New Folder** and give it a name. To move a notebook, hold a finger on it, choose **Move to a Folder…** and pick the folder. A folder can have folders in it. A notebook that you start inside a folder stays there.
+Touch **New Folder** and give it a name. To move a notebook, hold a finger on it, choose **Move to a Folder** and pick the folder. A folder can have folders in it. A notebook that you start inside a folder stays there.
 
 The folders are ordinary folders in Teach’s own folder in the Files app, so you can also sort them there. A folder with anything in it can’t be deleted.
 

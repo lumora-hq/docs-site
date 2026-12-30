@@ -2,7 +2,7 @@
 
 On the same network, Present can put your page on the room’s screens, let you draw over a slide, find Bible passages for you and send you quiet messages.
 
-## Pair your device
+## Pair your device [#pair-the-ipad]
 
 **Show a code in Present**
 
@@ -10,7 +10,7 @@ On the Mac, open **Settings › Phones and tablets** and choose **Pair a device�
 
 **Scan it**
 
-In Teach, open **More** and choose **Connect to Present…**, then **Scan the QR code**. You can also type the address and the code. On a Mac, type them: Teach doesn’t scan there.
+In Teach, choose **More › Room**, touch **Connect** beside **Not connected**, then **Scan the QR code**. You can also type the address and the code. On a Mac, type them: Teach doesn’t scan there.
 
 **Approve it on the Mac**
 
@@ -18,7 +18,7 @@ Check that both show the same verification number, then approve the device.
 
 ## Put your page on the screens
 
-Switch on **Offer My Page to Present** in **More**. The producer now sees your page in Present and puts it on the screens when it is time. They can take it off again too. Your page can’t go there by itself.
+Switch on **Offer My Page to Present** under **More › Room**. The producer now sees your page in Present and puts it on the screens when it is time. They can take it off again too. Your page can’t go there by itself.
 
 ![Lumora Present on the Mac. A line at the top says that Pastor’s iPad’s page is on the screens and covers the slides, with a button to take it off.](/shots/present/page-on-screens.webp)
 
@@ -28,7 +28,7 @@ You can write on the slide that the room is looking at. Underline a phrase of th
 
 **Open the slide**
 
-In Teach, choose **More › Draw over the Slide**. You see the slide that is on the room’s screens, and only you see what you draw.
+In Teach, choose **More › Room › Draw over the Slide**. You see the slide that is on the room’s screens, and only you see what you draw.
 
 **The producer puts it on**
 
@@ -36,7 +36,7 @@ In Present, the producer opens **Notebook Help** and chooses **Show on screens**
 
 ![Draw over the Slide in Teach: the Psalm 23 slide from Present, with some words underlined and two circled by hand, and a red edge round it.](/shots/teach/slide.webp)
 
-A drawing belongs to its slide. When the slide changes, the ink goes with it, and it is there again when the slide comes back. **Clear** removes it. It is in no notebook unless you touch **Keep as a Page**, which adds the slide and your ink as the last page. **Done** brings you back to your own page.
+A drawing belongs to its slide. When the slide changes, the ink goes with it, and it is there again when the slide comes back. **Clear** removes it. It is in no notebook unless you touch **Keep**, which adds the slide and your ink as the last page. **Done** brings you back to your own page.
 
 A video or a moving background isn’t in the picture you draw on. The room does see it.
 
@@ -60,7 +60,7 @@ A message such as “5 minutes left” shows at the top for you alone. **Got it*
 
 ## Ask for help
 
-Touch **Ask for Help**, and the producer can add a page to your notebook, or remove a slip of the pen, from their desk. To stop this, switch off **Let the Producer Help** in **More**.
+Touch **Ask for Help** at the top of **More**, and the producer can add a page to your notebook, or remove a slip of the pen, from their desk. To stop this, switch off **Let the Producer Help** under **More › Room**.
 
 ## Move the slides
 

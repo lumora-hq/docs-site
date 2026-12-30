@@ -34,9 +34,9 @@ The simulators that Teach is tested in have no such camera. Try it at home first
 
 ## A link to another page
 
-Choose **Add › Link to a Page…** and touch the page it leads to. Put the link over a word or a drawing, then touch away from it. From then on:
+Choose **Add › Link to a Page** and touch the page it leads to. Put the link over a word or a drawing, then touch away from it. From then on:
 
-- One touch follows the link. **Back to page 1** brings you back.
+- One touch follows the link. The button **Page 1**, with an arrow, brings you back.
 - Hold it to move it, or to change where it leads.
 
 Only you see the link, never the room. Links also work in [a PDF you share](/teach/share).
@@ -45,6 +45,6 @@ Only you see the link, never the room. Links also work in [a PDF you share](/tea
 
 ## Paper and templates
 
-**More › Paper** makes the page blank, ruled, grid or dotted, or a blackboard.
+**More › Page** makes the page blank, ruled, grid or dotted, or a blackboard.
 
-To use a page again, choose **More › Save Page as Template…**. **Add › Page from Template…** has your own templates and four that come with Teach: **Title and Space**, **Three Points**, **Two Columns** and **Timeline**.
+To use a page again, choose **More › Page › Save as Template**. **Add › Page from Template** has your own templates and four that come with Teach: **Title and Space**, **Three Points**, **Two Columns** and **Timeline**.

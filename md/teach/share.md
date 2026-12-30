@@ -1,12 +1,12 @@
 # Share your pages
 
-Give out the pages as a PDF, put them beside the recording in Lumora Watch, copy the typed text, or share a page as a video.
+Give out the pages as a PDF, put them beside the recording in Lumora Watch, copy the words, or share a page as a video.
 
 ## As a PDF
 
 **Choose the pages**
 
-Open the notebook and choose **More › Share as PDF…**. All pages are chosen. Touch one to leave it out.
+Open the notebook and choose **More › Notebook › Share as PDF**. All pages are chosen. Touch one to leave it out.
 
 **Send it**
 
@@ -34,10 +34,10 @@ Choose **Publish the pages**. Nobody sees them before that.
 
 Teach doesn’t send anything to Watch by itself.
 
-## The typed text
+## The words
 
-**More › Copy as Outline…** shows the typed text of the notebook, page by page. Change it if you like, then **Copy** or **Share** it. Handwriting, your private notes and what is under a cover are not in it.
+**More › Notebook › Copy as Outline** shows the words of the notebook, page by page, handwriting too. Read it through first, because handwriting is easily misread. Change what you like, then **Copy** or **Share** it. Your private notes and what is under a cover are not in it.
 
 ## A page as a video
 
-**More › Replay Page** plays the page back stroke by stroke. The button at the top right shares it as a video without sound. Switch on **Show on the Room’s Screen** to play it to the room.
+**More › Page › Replay** plays the page back stroke by stroke. The button at the top right shares it as a video without sound. Switch on **Show on the Room’s Screen** to play it to the room.

@@ -44,8 +44,8 @@ They also work on an iPad with a keyboard, except the one for the room’s windo
 ## What a Mac doesn’t have
 
 - **The lock**, which is against stray touches.
-- **Scan Paper** and **Measure the Delay…**, which need the camera on the back.
-- Scanning Present’s QR code. [Pair](/teach/with-present#pair-your-device) by typing the code instead.
+- **Scan Paper** and **Measure Delay**, which need the camera on the back.
+- Scanning Present’s QR code. [Pair](/teach/with-present#pair-the-ipad) by typing the code instead.
 
 ## Move a notebook between them
 
