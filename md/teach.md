@@ -42,7 +42,11 @@ While the screen is locked, **Notebook** and **Help** are put away.
 
 ## Speak from it
 
-[Connect a screen](/teach/show-the-room), and the room sees the page and nothing else. For you alone there are [private notes and a timer](/teach/notes-and-timer). With Lumora Present on the same network, you can also [draw over its slides](/teach/with-present#draw-over-the-slide).
+[Connect a screen](/teach/show-the-room), and the room sees the page and nothing else. For you alone there are [private notes and a timer](/teach/notes-and-timer), and you can [record what you say](/teach/record). With Lumora Present on the same network, you can also [draw over its slides](/teach/with-present#draw-over-the-slide).
+
+## Give them something to take home
+
+[Share the pages as a PDF](/teach/share), or [have a handout drafted](/teach/handout) from them, with questions for small groups.
 
 ## Where notebooks are kept
 

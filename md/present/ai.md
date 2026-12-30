@@ -38,6 +38,8 @@ In a song’s editor, paste the words and press **Lay out…**. Present finds th
 
 In **Library › Presentations**, press **From sermon notes…** and paste the notes. Present picks out points, sayings and Bible passages. The words on a slide are the preacher’s own, and the verses come from your installed Bible.
 
+A speaker can also [send the words from Lumora Teach](/teach/with-present#make-slides-from-your-pages). They wait above the presentations until you touch **Open** or **Remove**.
+
 What stands in square brackets, or after `NB`, is never read and never on a slide. Present also leaves out what sounds like a note to the preacher, but it can miss one, so read every slide.
 
 ## Find songs for a service

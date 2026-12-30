@@ -12,6 +12,8 @@ Choose **Add › Bible Passage**. Type a reference such as `Psalm 23:1-4`, or ch
 
 The King James Version is in the app and works without the internet. [Paired with Lumora Present](/teach/with-present#add-a-bible-passage), Teach asks your church’s Bibles there first.
 
+You can also write the reference by hand, and [Teach offers the passage](/teach/handwriting#bible-verses-as-you-write).
+
 ## Text and pictures
 
 - **Text** adds typed words. Touch them for their size, weight, colour and side, and touch twice to change the words.

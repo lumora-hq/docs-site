@@ -46,6 +46,26 @@ This needs the newest Lumora Present. With an older one, Teach says **Needs a ne
 
 Rehearse it with your own slides and projector first.
 
+## Make slides from your pages
+
+Send the words of your pages to the Mac, and Present drafts slides from them.
+
+**Choose the pages**
+
+In Teach, choose **More › Notebook › Slides from Pages**, pick the pages and touch **Next**.
+
+**Check the words**
+
+Teach shows what it read from each page. Correct anything that is wrong, then touch **Send**. Only these words go: not the pages, not your private notes, and nothing that is under a cover.
+
+**The producer makes the slides**
+
+The words wait in Present under **Library › Presentations**. The producer touches **Open** and [checks each slide](/present/ai#make-slides-from-sermon-notes). Nothing is on the room’s screens until they put it there.
+
+![Presentations in Lumora Present: above the list, a line that says Sermon notes from Pastor’s iPad, with Remove and Open buttons.](/shots/present/received-notes.webp)
+
+This needs a recent Lumora Present with [its writing model](/present/ai) set up.
+
 ## Add a Bible passage
 
 Teach has [the King James Version](/teach/on-the-page#a-bible-passage) of its own. Paired with Present, it asks your church’s Bibles there first.
