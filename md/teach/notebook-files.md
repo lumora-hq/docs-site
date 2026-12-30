@@ -9,7 +9,7 @@ This is format version 4. Version 2 added typed text and pictures on a page, ver
 ## The folder
 
 A notebook’s folder has a name ending in `.lumoranotebook`. On an iPad or a Mac it shows as one
-file; its uniform type identifier is `org.lumora.teach.notebook`. Anywhere else it is a plain
+file; its uniform type identifier is `xyz.lumorahq.teach.notebook`. Anywhere else it is a plain
 folder.
 
 ```
@@ -84,7 +84,7 @@ new version. See [Changing the format](/teach/notebook-files#changing-the-format
 
 | Key | Value |
 |---|---|
-| `format` | Always `"org.lumora.teach.notebook"`. It says what the file is. |
+| `format` | `"xyz.lumorahq.teach.notebook"`. It says what the file is. Earlier versions of Teach wrote `"org.lumora.teach.notebook"`, so a reader should take either. |
 | `formatVersion` | `4` if there is a link on any page, otherwise `3` if there is a cover, otherwise `2` if any page has an `objects.json`, otherwise `1`. Required. |
 | `id` | The notebook’s id. Required. |
 | `title` | The notebook’s title. Empty if missing. |

@@ -13,7 +13,7 @@ altogether. The second is a dark A4 page with no ink. A third page was erased.
 ```json
 {
   "created": "2026-12-25T10:00:00.000Z",
-  "format": "org.lumora.teach.notebook",
+  "format": "xyz.lumorahq.teach.notebook",
   "formatVersion": 1,
   "id": "6f1c2a9e-4b7d-4e5a-9c3f-2d8a1b0e7f64",
   "pages": [
