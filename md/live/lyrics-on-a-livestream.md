@@ -27,31 +27,35 @@ Neither app can use NDI in its App Store version.
 
 **Install NDI Tools**
 
-Install it on both Macs. Then quit Present and open it again, so that it finds NDI.
+Install it on both Macs. Then quit both apps and open them again. In Present, **Settings › Screens and sound** now says that NDI is installed, beside **Outputs**.
 
 **Send the words from Present**
 
-Open **Settings › Screens and sound** and press **Add an output…**. For what it shows, choose **Broadcast**. For **Send to**, choose **A network video source (NDI)**. Keep the name it suggests, and add it.
+In **Settings › Screens and sound**, press **Add an output…**. For **Send to**, choose **A network video source (NDI)**. The rest is then set for you: it shows **Broadcast**, and the background is **Transparent**. Keep the name, such as Lumora – Broadcast, and press **Add output**.
 
 Then open **More** on the new output’s card. For **Songs and readings look**, choose **Lower Third**. The stream now gets two lines along the bottom, while the room keeps its full slides.
 
 **Take them in Live**
 
-In **Set up › Sources**, press **Add a source…**. Under **NDI**, pick the name from the last step, and call the source something like Lyrics.
+In **Set up › Sources**, press **Add a source…**. Open **Picture from** and, under **NDI**, pick the name from the last step. Change the **Name** to something short like Stream words, and press **Add source**.
 
-The words have no background, so the camera shows behind them.
+While Present shows a slide, its words are in the source’s picture. They are on black there. In a scene, the camera shows behind them.
 
 ![Live’s Set up view: seven sources with their pictures, among them Lumora Present, and the chosen source’s settings at the right.](/shots/live/setup.webp)
 
 **Make a scene with both**
 
-In **Set up › Scenes**, press **Add a scene…** and start it with your camera. Then use **Add a layer** to put in Lyrics, and give it the **Full frame**. It has to be above the camera in the list: the top is drawn in front.
+In **Set up › Scenes**, press **Add a scene…**. For **Shows**, choose your camera, call the scene something like Band and lyrics, and press **Add scene**.
 
-Call it something like Band and lyrics. Keep a scene with the camera alone too.
+Then go to **Layers** at the right. Use **Add a layer** to put in Stream words. Live puts it small in a corner at first: change its place to **Full frame**. It has to be above the camera in the list: the top is drawn in front. Keep a scene with the camera alone too.
+
+**Not “Lower strap, for lyrics”**
+
+That place shows only the middle of the slide. The words from step 2 are at the bottom, so they would be cut off. The scene **Wide + lyrics**, which comes with the show **Two cameras and lyrics**, is set that way. If you use it, change its Lyrics layer to **Full frame** and its Lyrics source to Present’s NDI output.
 
 **Use it in the service**
 
-In **Produce**, choose the scene. Look at it in **Preview**, then press **Take**. From here on the person at Present changes the words, in the room and on the stream at once. You only choose the scene.
+In Present, open the service and press **Present this service**, then **Start presentation**. In Live, go to **Produce** and choose the scene. Look at it in **Preview**, then press **Take**. From here on the person at Present changes the words, in the room and on the stream at once. You only choose the scene.
 
 ![Live’s Produce view during a service: Preview at the left with a slide from Present, Program at the right with the pulpit, and the scenes below them, one of them Band and lyrics.](/shots/live/produce.webp)
 
@@ -69,6 +73,10 @@ In **Produce**, choose the scene. Look at it in **Preview**, then press **Take**
 
 Check that NDI Tools is on both Macs, that Present was opened again after you installed it, and that both Macs are on the same network. In System Settings › Privacy & Security › Local Network, both apps have to be allowed.
 
+**The camera is there, but no words**
+
+Look at the source in **Set up › Sources**. If the words are in its picture, the layer is in the wrong place: set it to **Full frame** in the scene. If they aren’t, check that a slide is live in Present and isn’t cleared.
+
 **There is a colour or black behind the words**
 
 In Present, open the output’s settings and set **Background** to **Transparent**.
@@ -79,7 +87,7 @@ The output has the same look as the room. Under **More** on its card, set **Song
 
 **The camera covers the words**
 
-In the scene, the camera is above the words. Move Lyrics to the top of the list of layers.
+In the scene, the camera is above the words. Move Stream words to the top of the list of layers.
 
 **The words are on the stream when they shouldn’t be**
 

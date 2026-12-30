@@ -38,29 +38,31 @@ Copy them to a folder on the Mac that has Present. Work with the copy, and leave
 
 **Try a few first**
 
-With separate files, put five songs you know well in a folder of their own. In Present, choose **File › Import…**, or drop the folder on the window.
+With separate files, put five songs you know well in a folder of their own. In Present, choose **File › Import…** and then **Choose files…**, or drop the folder on the window. If Present is new on this Mac, its setup asks for your songs too. You can skip that and do it here.
 
-With one database, such as EasyWorship’s, give Present the whole of it and untick all but five in the next step.
+With one database, such as EasyWorship’s, give Present the whole of it. In the next step, untick **All** and tick five songs.
 
 **Look at the list, then import**
 
-Present shows every song it found, and what it noticed about each. Nothing is in your library yet. Untick what you don’t want. If a song is there already, choose **Leave them out** or **Keep both**. Then press the import button at the bottom.
+Present shows every song it found, and what it noticed about each. Nothing is in your library yet. Untick what you don’t want. Then press the import button at the bottom.
+
+When it is done, press **Show in Library** to see what came in.
 
 ![The import in Present: nine songs and one presentation with a tick beside each, a warning that chords were left out of one song, and a choice for songs that are already in the library.](/shots/present/import.webp)
 
 **Read them through**
 
-Everything you brought in has a tag with the day, so you can find it in the **Library**. Open the five songs beside your old program and compare:
+Everything you brought in has a tag with the day, so you can find it in the **Library** later too. Open the five songs beside your old program and compare:
 
 - Is every verse there, and the chorus where it belongs?
 - Are the lines broken where people breathe?
 - Is there a second text, such as a translation? A song from ProPresenter keeps only the first.
 
-If they are right, import the rest the same way, and leave out the five you have. If something is wrong, **Undo** takes the import back.
+If they are right, import the rest the same way. Present sees the five you have and leaves them out, unless you choose otherwise. If a song is wrong, correct it in the Library, or right-click it and choose **Delete**.
 
 **Use them on a Sunday**
 
-In **Plan**, open the service, press **Add item** and choose the songs. Go through every slide of them once before people come. When it is time, press **Present this service**.
+In **Plan**, open the service, or make one with the **+** beside **Plans**. Press **Add item** and choose the songs. Go through every slide of them once before people come. When it is time, press **Present this service**, then **Start presentation**.
 
 ![A plan in Present: the order of service with songs, readings and announcements under Gathering, Word and Response, and a Present this service button.](/shots/present/plan.webp)
 
@@ -87,7 +89,9 @@ From ProPresenter, a document is taken as a song if it has a CCLI number or grou
 
 **I have songs twice**
 
-They were in the library before, and **Keep both** was chosen. If you have just imported them, **Undo** takes the import back. Then import again with **Leave them out**.
+They were in the library before, and **Keep both** was chosen. In the Library, right-click the ones you don’t want and choose **Delete**. Next time, choose **Leave them out**.
+
+Right after an import, a message at the bottom offers **Undo** for a few seconds. That takes the whole import back.
 
 **Some songs are only on paper**
 

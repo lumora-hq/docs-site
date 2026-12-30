@@ -14,7 +14,9 @@ Present lists every song and presentation, with what it noticed about each. Unti
 
 **Import**
 
-Press the import button at the bottom. Everything that comes in has a tag with the day, so that you can find it again in the Library. **Undo** takes the import back, unless it replaced songs you had: those can’t be put back.
+Press the import button at the bottom. Everything that comes in has a tag with the day, so that you can find it again in the Library.
+
+When you close the result, a message at the bottom offers **Undo** for a few seconds. It takes the import back, unless it replaced songs you had: those can’t be put back. Later, delete songs in the Library.
 
 ![The import: a list of the songs and presentations that were found, with a tick beside each, and choices for songs that are already in the library.](/shots/present/import.webp)
 

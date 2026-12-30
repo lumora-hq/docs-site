@@ -12,7 +12,7 @@ Add an output with the **Broadcast** role and send it to NDI. It has the slide�
 
 **Take them in Live**
 
-In **Set up › Sources**, add a source and pick that NDI source. Put it as a layer over a camera in a scene.
+In **Set up › Sources**, add a source and pick that NDI source. Put it as a layer over a camera in a scene, at **Full frame**. The guide [Show lyrics on a livestream](/live/lyrics-on-a-livestream) goes through every step.
 
 Both Macs need the NDI runtime, which comes with NDI Tools. Neither app brings it. The App Store version of Live can’t receive NDI.
 
