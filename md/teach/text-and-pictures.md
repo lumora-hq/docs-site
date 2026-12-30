@@ -1,16 +1,16 @@
-# Text, pictures and covers
+# Text, pictures, covers and links
 
-Typed text and pictures lie under the ink. Covers lie over it, and hide what is there until the speaker lifts them.
+What lies on a page beside its ink, and the speaker’s private notes about the page.
 
 ## objects.json
 
-Typed text, pictures and covers. Text and pictures lie over the paper and under the ink, so that a
+Typed text, pictures, covers and links. Text and pictures lie over the paper and under the ink, so that a
 word can be underlined and a place on a map circled. Covers lie over the ink, and hide what is under
 them. A page that has never had any of these has no such file.
 
 | Key | Value | If missing |
 |---|---|---|
-| `formatVersion` | `3` if any of `objects` is a cover, otherwise `2` | `2` |
+| `formatVersion` | `4` if any of `objects` is a link, otherwise `3` if any is a cover, otherwise `2` | `2` |
 | `modified` | When an object was last added, changed or removed | never |
 | `objects` | The objects on the page | none |
 | `removedObjects` | The ids of every object ever removed from the page | none |
@@ -32,8 +32,8 @@ An object:
 | `orderModified` | When the object was last put where it is in the order | never |
 | `frame` | Where it is on the page: `[x, y, width, height]`, in points. Required. | |
 | `frameModified` | When the frame was last changed | never |
-| `text`, `picture` or `cover` | What it is, described below. One of the three is required. | |
-| `contentModified` | When the text, the picture or the cover was last changed | never |
+| `text`, `picture`, `cover` or `link` | What it is, described below. One of the four is required. | |
+| `contentModified` | When the text, the picture, the cover or the link was last changed | never |
 
 An object may reach past the edges of the page. The part outside is not shown.
 
@@ -71,6 +71,32 @@ not hand on what is under it in another form, such as the text of a PDF.
 **Whether a cover has been lifted is not in the file.** A cover is put down so that a page can be
 taught from, and lifted while it is being taught; opened again, the page is as it was prepared,
 with every cover down. So a program that reads a notebook must take every cover to be down.
+
+`link`:
+
+| Key | Value | If missing |
+|---|---|---|
+| `page` | The id of the page it leads to, in this notebook. Required. | |
+
+A link is a place to touch, and draws nothing: what is seen there is the page’s own ink, text or
+pictures. Show its frame to the page’s author if you like, and to no one else. The page it names may
+have been erased, or not have arrived yet; that is not an error, and the link then leads nowhere.
+
+## notes.json
+
+What the speaker wrote for themselves about the page. It lies beside the page’s `page.json`. A page
+that has never had notes has no such file.
+
+| Key | Value | If missing |
+|---|---|---|
+| `formatVersion` | `4` | `4` |
+| `text` | The notes. A line break is a line break. | none |
+| `textModified` | When they were last changed | never |
+
+**Notes are private.** They must not be drawn on the page, shown to the room, or put in anything
+made from the page to be handed on, such as a PDF. They do go with the notebook itself, whoever it
+is given to. Notes that were emptied leave the file behind, with its date, so that an older copy’s do
+not come back.
 
 ## Assets
 

@@ -2,7 +2,7 @@
 
 From a script, with a list you keep somewhere else.
 
-![The console’s Services page: five services coming up on three days, with one service’s time, campus and audience beside it](/shots/platform/services.webp)
+![The console’s Services page: seven services coming up on four days, with one service’s time, campus and audience in a sheet beside the list](/shots/platform/services.webp)
 
 You need [a token](/platform/get-a-token) of a producer, media manager, administrator or owner.
 
@@ -43,6 +43,10 @@ If you get `VERSION_MOVED`, someone changed it in the console meanwhile. Read it
 ## Call one off
 
 [Cancel](/platform/api/services/cancel) works until the service has begun. Cancelling twice does no harm.
+
+## Say what happens in it
+
+A service says when people may watch. For the songs, the readings and how long each part takes, [make a plan](/platform/plan-a-service). A plan can link to the service, and changes nothing about it.
 
 ## On the day
 

@@ -2,7 +2,7 @@
 
 Add a song, a reading or a heading to a plan, move things around, or take them out.
 
-![A plan in Present: the order of service with songs, scripture and announcements, and the chosen song’s slides at the right.](/shots/present/plan.webp)
+![A plan in Present: the order of service with songs, scripture and announcements, and the service’s date, people and notes at the right.](/shots/present/plan.webp)
 
 ## Before you start
 

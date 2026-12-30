@@ -6,7 +6,7 @@ Offers the device’s page and, while it is on screen, carries what changes on i
 
 Any role · A stream both ways
 
-**Check that it is there.** Present offers this when `GetDesktopInfo` lists the capability `canvas`.
+**Check that it is there.** Present offers this when `GetDesktopInfo` lists the capability `canvas`. Ink over the slide needs `canvas-over-slide` too.
 
 ## Request
 
@@ -42,6 +42,7 @@ Says what is offered.
 | Field | What it is |
 |---|---|
 | `title` string | What the producer reads beside the device’s name, for example the notebook’s title. At most 200 characters. |
+| `over_slide` bool | What is offered is ink over the desktop’s own slides, not a page of the device’s. Only for a desktop with the capability “canvas-over-slide”. The same in every offer of a stream. |
 
 ### CanvasUpdate
 
@@ -53,7 +54,7 @@ What changed. A part that is absent has not changed.
 | `page` CanvasPage | The page, when it or the part in view changed. The first update after `on_screen` turns true has it. |
 | `strokes` list of CanvasStroke | Strokes in progress that changed. |
 | `pointer` CanvasPointer | The pointer, when it moved, began or stopped. |
-| `plain` CanvasColor | One flat colour in place of the page, for measuring how long a change takes to reach the screen. It stays until an update with `page`. |
+| `plain` CanvasColor | One flat colour in place of the page, for measuring how long a change takes to reach the screen. It stays until an update with `page`. Not over a slide. |
 | `device_us` uint64 | When the newest thing in this update happened, in microseconds on the device’s own steady clock. The desktop does not read it: it is passed on so that a test on one machine can measure the way through. |
 
 ### CanvasPage
@@ -66,6 +67,7 @@ The page the room is looking at and which part of it.
 | `visible` CanvasRect | The part of the page in view. The desktop fits it inside the output with black around it, and draws nothing outside it. |
 | `paper` CanvasColor | The paper’s colour, for what no picture covers yet. |
 | `covers` list of CanvasRect | Where the page is covered. The covers themselves are in the picture; the line in progress is not drawn inside them. |
+| `slide` CanvasSlide | The slide it is ink on: required when the offer is `over_slide`, and not allowed otherwise. `paper` and `covers` then mean nothing. Another slide is another page, with a `page_id` of its own. |
 
 ### CanvasStroke
 
@@ -117,6 +119,15 @@ A rectangle in page points: origin at the page’s top-left corner, y downwards.
 | `y` float | Its top edge. |
 | `width` float | Its width. |
 | `height` float | Its height. |
+
+### CanvasSlide
+
+Names the slide that ink is drawn on, as the status stream does (SlideSummary).
+
+| Field | What it is |
+|---|---|
+| `slide_id` string | The slide. At most 128 bytes. |
+| `content_hash` string | What it looks like. At most 128 bytes. A slide that was edited is another slide: the ink would not lie where it did. |
 
 Proto:
 

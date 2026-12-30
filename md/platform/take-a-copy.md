@@ -2,7 +2,7 @@
 
 An export has all that is the church’s own, in files anyone can read.
 
-![The console’s Exports page with one export, ready until 3 January 2027](/shots/platform/exports.webp)
+![The console’s Exports page with one export, ready until 5 January 2027](/shots/platform/exports.webp)
 
 Only an owner may make one, since it has everyone’s names and addresses. The church’s owners and administrators are told by email.
 
@@ -46,8 +46,8 @@ shasum -a 256 -c checksums.sha256
 | `README.txt` | What this is, for a person |
 | `manifest.json` | Every file with its size and checksum, what couldn’t be had, and what was left out |
 | `configuration/` | How the church is set up, as YAML |
-| `data/` | People, messages, services and the rest, as JSON |
-| `media/` | Recordings, captions and pictures |
+| `data/` | People, messages, services, plans and the rest, as JSON |
+| `media/` | Recordings, captions, pictures and sermon pages |
 
 It has no password, no token and no stream key.
 

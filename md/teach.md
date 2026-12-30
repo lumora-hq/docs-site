@@ -1,31 +1,43 @@
 # Get to know Teach
 
-Teach is for handwritten notes, PDFs and whiteboards on an iPad. The speaker writes, and the room sees a clean copy of the page.
+Teach is for handwritten notes, PDFs and whiteboards on an iPad, an iPhone or a Mac. The speaker writes, and the room sees a clean copy of the page.
 
 ![A page in Teach on an iPad: handwritten notes on Psalm 23 beside a drawing of hills and a path, a red edge round the page, tools along the top and small pictures of the pages below.](/shots/teach/editor.webp)
 
 ## Start a notebook
 
-![Teach’s library: the notebook used last at the left, six ways to start a new one at the right, and four older notebooks below.](/shots/teach/library.webp)
+![Teach’s library on an iPad: a search field, the notebook used last at the left, six ways to start a new one at the right, then two folders and the other notebooks.](/shots/teach/library.webp)
 
-Under **Start With** there is a blank page, a blackboard, three points, a Bible passage, and a PDF or picture. **Your Templates** has pages you saved for using again.
+Under **Start With** there is a blank page, a blackboard, three points, a Bible passage, and a PDF or picture. **Your Templates** has pages you saved for using again. **New** starts with a blank page.
+
+As the notebooks add up, [search, folders and favourites](/teach/library) keep them in order.
 
 ## Write
 
 - **Pen** opens the pens, the colours and three thicknesses.
 - **Highlight**, **Erase** and **Select** are beside it.
-- **Add** puts in text, a picture, a file, a Bible passage, a cover or another page.
+- **Add** puts in [text, a Bible passage, a picture, a cover, a link](/teach/on-the-page) or another page.
 - Rest at the end of a line, an arrow, a circle or a box, and it is tidied for you.
 
-Without a pencil, open **More** (the three dots) and switch on **Draw with a Finger**.
+On an iPad without a pencil, open **More** (the three dots) and switch on **Draw with a Finger**. [On an iPhone and a Mac](/teach/iphone-and-mac) a finger or the mouse draws from the start.
 
-![The pens in Teach: seven inks, eight colours and three thicknesses, over a crayon drawing of the ark and a rainbow.](/shots/teach/pens.webp)
+![The pens in Teach: seven inks, six colours with a wheel for any other, and three thicknesses, over a crayon drawing of the ark and a rainbow.](/shots/teach/pens.webp)
+
+## Speak from it
+
+[Connect a screen](/teach/show-the-room), and the room sees the page and nothing else. For you alone there are [private notes and a timer](/teach/notes-and-timer). With Lumora Present on the same network, you can also [draw over its slides](/teach/with-present#draw-over-the-slide).
 
 ## Where notebooks are kept
 
-They are ordinary files on the iPad, in the Files app, and work without the internet. There is no account. [Their format is described here](/teach/notebook-files), so other software can read them too.
+They are ordinary files on your own device, and work without the internet. There is no account. [Their format is described here](/teach/notebook-files), so other software can read them too.
 
-Teach needs iPadOS 18 or later.
+## What you need
+
+An iPad or iPhone with iPadOS or iOS 18 or later, or a Mac with macOS 15 or later. It is the same app on all three.
+
+**Not tried on a Sunday yet**
+
+So far Teach has mostly run in the iPad and iPhone simulators and on one Mac. It has hardly been tried with a real Apple Pencil or a real projector. Rehearse with your own screen before you rely on it.
 
 ## What you can build on
 

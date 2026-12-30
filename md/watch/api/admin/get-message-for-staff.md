@@ -28,7 +28,7 @@ Needs a login · Owner · Administrator · Media manager · Publisher
 | `published_at` time, or null | When it was, or will be, published. |
 | `created_at` time | When it was made. |
 | `updated_at` time | When it last changed. |
-| `day` time | The day the list is ordered by: when it is published, else when its service began, else when it was made. |
+| `day` time | The day the list is ordered by, unless that is by title: when it is published, else when its service began, else when it was made. |
 | `duration_ms` number, or null | How long it is, in milliseconds. |
 | `series` object, or null | The series it is in. |
 | `series.id` text | The series’ id. |
@@ -43,6 +43,7 @@ Needs a login · Owner · Administrator · Media manager · Publisher
 | `asset` object or , or null | Its recording. |
 | `pending_asset` object or , or null | A new recording that takes over once it is processed. |
 | `upload` object or , or null | A recording still being sent for it. |
+| `sermon_pages` object or , or null | The preacher’s pages, for people to read beside the recording. `null` for none. |
 | `drafts` list | AI drafts nobody has decided on yet. |
 | `drafts[].id` text | The draft’s id. |
 | `drafts[].kind` text | What it is a draft of. One of `captions`, `chapters`, `details`, `summary`, `translation`, `poster`, `clips`. |
@@ -191,6 +192,15 @@ let (data, _) = try await URLSession.shared
     "publish": true,
     "go_over": true,
     "restore": false
+  },
+  "sermon_pages": {
+    "id": "01a2861c-91d0-7f05-8a4e-3b1c55d0e7aa",
+    "state": "draft",
+    "file_name": "Christmas Eve.pdf",
+    "pages": 6,
+    "size_bytes": 1840220,
+    "created_at": "2026-12-24T23:02:11Z",
+    "published_at": null
   },
   "deleted": null,
   "synopsis": null,

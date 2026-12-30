@@ -2,13 +2,14 @@
 
 Comms is an intercom for the people behind the service. Hold a key, and the right people hear you, over the church’s own network.
 
-![The Intercom in the Mac app. Six channels as large keys: Production and Stage are violet and say TALKING. At the left are the six people who are here. The bar at the bottom says TALKING to Production and Stage, they hear you now.](/shots/comms/talking.webp)
+![The Intercom in the Mac app: a tile for each of the six people who are here and for two lines to another intercom, and below them a talk key for each of six channels. Production and Stage are violet and say TALKING. The bar at the bottom says TALKING to Production and Stage, they hear you now.](/shots/comms/talking.webp)
 
 ## How it fits together
 
 - **One Mac is the intercom.** It passes the sound on, and knows who may hear and talk. It is an ordinary copy of Lumora Comms, so there is nothing else to install.
 - **Everyone else joins it** with Lumora Comms on a Mac, an iPhone or an iPad.
 - **A channel** is a line that people talk on, such as Production, Cameras or Stage.
+- **A bridge**, if you want one, [joins a channel to an intercom you already have](/comms/bridge).
 - **A person** has a name, a job and a role, and may hear or talk on the channels you choose.
 
 It all happens on the church’s network, and works without the internet. No sound is recorded.
@@ -49,6 +50,6 @@ So far Comms has run on one Mac and in the iPhone and iPad simulator. It has not
 ## What it doesn’t do yet
 
 - It doesn’t follow Lumora Live. [Which camera is live](/comms/cues-calls-and-tally) is set by hand.
-- It doesn’t join a wired intercom. That is being built, and hasn’t been tried with real equipment.
+- [A bridge](/comms/bridge) to another intercom carries only sound, without call lights, and has never been tried with real equipment.
 - Nobody can join from outside the church’s network.
 - There is no app for Android or Windows, and no API for other software.

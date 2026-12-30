@@ -27,7 +27,7 @@ None of this has been measured in a church yet.
 
 ## Delay
 
-On one Mac, sound took about 30 ms from one station to another, and 50 ms with **Take away noise**. Your headset and Wi-Fi add to that.
+On one Mac, sound took about 30 ms from one station to another, and 50 ms with **Take away noise** on. Your headset and Wi-Fi add to that.
 
 ## Is it safe?
 

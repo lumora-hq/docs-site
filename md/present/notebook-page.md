@@ -1,10 +1,12 @@
 # Show a page someone writes on
 
-Put a handwritten page on the room’s screens, line by line as the pen moves. This is how Lumora Teach does it.
+Put a handwritten page on the room’s screens, or ink over the slide, line by line as the pen moves. This is how Lumora Teach does it.
 
 ## Before you start
 
 Check that `GetDesktopInfo` lists the capability `canvas`. The Viewer role is enough: the page only goes on the screens when someone at the Mac puts it there.
+
+The Swift library has these calls. The Kotlin one doesn’t yet, so on Android make them from the `.proto` files.
 
 ## Do it
 
@@ -27,6 +29,34 @@ A finished stroke stays a plain line until a picture has it. Send one soon with 
 ![Present’s Production panel: under Speaker’s page it says that Pastor’s iPad offers its page, with a button, Show on screens.](/shots/present/page-offered.webp)
 
 To take the page back, end your side of the stream.
+
+## Draw over the slide instead
+
+Your app can offer ink over Present’s own slides in place of a page. Check first that `GetDesktopInfo` lists `canvas-over-slide`. An older Present would show the drawing as a page that hides the slide.
+
+It works as above, with these differences:
+
+**Offer it**
+
+Set `over_slide` in the offer. It can’t change within a stream: to go from a page to ink, or back, open a new one. The person at the Mac then puts the new offer on the screens.
+
+**Show the slide under the pen**
+
+Take the live slide from `Status.live` and its picture from [GetSlideImage](/present/api/slides/get-slide-image). That picture is only for your own screen. Never send it back.
+
+**Name the slide on every page**
+
+Set `slide` to the live slide’s id and its `content_hash`. `visible` is the whole slide, in the shape of `Deck.aspect_ratio`. `paper` and `covers` mean nothing here.
+
+**Send only the ink**
+
+The picture must be a PNG, clear where there is no ink. A JPEG is refused, and so is `plain`.
+
+**Start again when the slide changes**
+
+Present takes the ink away with its slide, in the same frame. Send a page for the new slide, with a `page_id` of its own. If the service comes back to a slide, you may send its ink again.
+
+A slide that was edited has another `content_hash`, so it counts as another slide. A screen that draws the slide with a look of its own doesn’t show the ink.
 
 ## If the stream breaks
 

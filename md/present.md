@@ -1,16 +1,25 @@
-# Build on Present
+# Get to know Present
 
-Present runs the slides on the church’s Mac. Its remote API lets your own app follow the service and, if someone allows it, control it.
+Present runs the slides on the church’s Mac. Learn to use it, or build an app of your own that follows the service.
 
 ![Present during a service: the plan’s slides in groups at the left, the live slide and the next one at the right, with buttons for the next slide, black and clear.](/shots/present/window-live.webp)
 
-## What you can do with it
+## If you run the service
+
+- [Bring in your songs](/present/import-songs) from the program you use now.
+- [Use AI help](/present/ai) to lay out lyrics, make sermon slides and find songs, on your own Mac.
+- [Listen and show captions](/present/listening) while the service is on.
+- [Help a speaker with Teach](/present/help-a-speaker): put their page on the screens, or let them draw on the slide.
+
+## If you build an app
+
+Present’s remote API lets your own app follow the service and, if someone allows it, control it. You can:
 
 - See the live slide and the next one, the plan, the timers and the outputs, as they change.
 - Move through the service, black the screens, or send a message to the stage.
 - Search songs and scripture, and read or change the plan.
 - Play a service’s moving backgrounds on another screen.
-- Put a page someone writes on in front of the room.
+- Put a page someone writes on in front of the room, or let them draw over the slide.
 
 ## How it works
 

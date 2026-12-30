@@ -8,7 +8,7 @@ An error has a gRPC code, a sentence for a person, and details for your program 
 
 | Detail | What it says |
 |---|---|
-| `ErrorInfo` | Always there. `domain` is `lumora.platform.v1`, and `reason` is one of those below |
+| `ErrorInfo` | Always there. `domain` is `lumora.platform.v1`, or `lumora.plan.v1` for plans, and `reason` is one of those below |
 | `BadRequest` | Which field is at fault: `email`, `roles[1]`, `details.time_zone` |
 | `PreconditionFailure` | The kind, in `type`, when the reason is `FAILED_PRECONDITION`: `LAST_OWNER`, `TOO_EARLY`. Each call’s page lists its own |
 | `ResourceInfo` | What wasn’t found |
@@ -31,6 +31,8 @@ An error has a gRPC code, a sentence for a person, and details for your program 
 | `SUSPENDED_BY_OPERATOR` | `FAILED_PRECONDITION`. Whoever runs the server suspended it, and only they turn it on again. |
 | `OWNS_SUSPENDED_CHURCH` | `FAILED_PRECONDITION`. You own a church that whoever runs the server suspended, so you can’t make another. |
 | `EMAIL_NOT_VERIFIED` | `FAILED_PRECONDITION`. Your account’s email address isn’t confirmed. |
+| `NOTHING_CHANGED` | `FAILED_PRECONDITION`. The plan is as it was last published, so there is nothing to publish. |
+| `PEOPLE_AFFECTED` | `FAILED_PRECONDITION`. A change to a plan named a number of people to write to. Send 0: plans have no people yet. |
 | `RATE_LIMITED` | `RESOURCE_EXHAUSTED`. Too many calls. Wait and try again. |
 | `REGISTRATIONS_FULL` | `RESOURCE_EXHAUSTED`. The server has made as many churches as it makes in a day. |
 | `UNAVAILABLE` | `UNAVAILABLE`. The server can’t answer now. Try again in a moment. |

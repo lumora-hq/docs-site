@@ -6,7 +6,7 @@ Sends the finished picture of the page. It is a call of its own so that a large 
 
 Any role · One request, one reply
 
-**Check that it is there.** Present offers this when `GetDesktopInfo` lists the capability `canvas`.
+**Check that it is there.** Present offers this when `GetDesktopInfo` lists the capability `canvas`. Ink over the slide needs `canvas-over-slide` too.
 
 ## Request
 

@@ -105,6 +105,10 @@ The catalogue, with only what may be watched or shown now.
 | `media_items[].summary` object | The message in short. Left out when there is none, or when the message is for members only and you sent no member’s token. |
 | `media_items[].summary.summary` text | The summary. |
 | `media_items[].summary.questions` list of text | Questions for a small group. |
+| `media_items[].sermon_pages` object | The preacher’s pages, to read beside the recording. Left out when there are none published, or when the message is for members only and you sent no member’s token. |
+| `media_items[].sermon_pages.format` text | Always `pdf` for now. Take one you don’t know for no pages. |
+| `media_items[].sermon_pages.pages` number | How many pages it has. |
+| `media_items[].sermon_pages.uri` text | Where the file is, as a path from the server’s root. Other pages have another address. |
 | `media_items[].related` list | Messages like this one, best first, at most eight. Left out when the church does not have this on. |
 | `media_items[].related[].media_item_id` text | The other message’s id. |
 | `media_items[].related[].scripture` text | The chapter of the Bible both are on. Left out when there is none. |

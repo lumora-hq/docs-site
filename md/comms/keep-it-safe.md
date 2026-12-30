@@ -12,7 +12,7 @@ On the Mac that runs the intercom, in your own Library folder:
 
 | File | What is in it |
 |---|---|
-| `comms.db` | Channels, people, what each may do, paired devices, and a list of the changes made |
+| `comms.db` | Channels, people, what each may do, bridges, paired devices, and a list of the changes made |
 | `certificate.pem`, `key.pem` | What devices know the intercom by |
 | `admin.token` | What makes this Mac an administrator |
 

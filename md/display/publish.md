@@ -14,7 +14,27 @@ Layouts go into playlists, and playlists go to groups of screens. Nothing change
 
 ![The layout editor in the Mac app, with a picture of a lighthouse at sunset, the words Picnic by the harbor and Saturday at noon, on the green, and a QR code. The parts are listed on the left and the settings of the chosen text are on the right.](/shots/display/editor.webp)
 
-## Do it
+## In the Mac app
+
+**Make a layout**
+
+Under **Layouts**, start from a template or an empty one. Put in parts with **Add**, and move them with the pointer. **Look again**, at the left, says what may be hard to read. Save it with **⌘S**.
+
+**Put it in a playlist**
+
+Under **Playlists**, and choose how long each layout stays.
+
+**Give the playlist to a group**
+
+Under **Screens**, open a group’s settings and make it the **Usual playlist**. That needs an administrator. Or let a [schedule](/display/schedules) play it.
+
+**Publish**
+
+Press **Publish** at the top, tick the groups, and choose **Now** or **At a time**. **Before it goes** says what is missing.
+
+If something is wrong after all, **Go Back to This…** beside an earlier one puts it on the screens again.
+
+## In a script
 
 **Save a layout**
 
@@ -71,4 +91,4 @@ When an error stops it, the call itself still succeeds. The reply then has no `p
 
 ## Go back
 
-[RollBack](/display/api/scheduling/roll-back) publishes an earlier revision’s content again, at once, as a new revision. The pictures of a group’s last 20 revisions are always kept, so any of those can come back.
+In a script, [RollBack](/display/api/scheduling/roll-back) publishes an earlier revision’s content again, at once, as a new revision. The pictures of a group’s last 20 revisions are always kept, so any of those can come back.

@@ -1,6 +1,6 @@
 # PeopleService.List
 
-Lists the church’s members and, on the first page, its open invitations. Give `query` or `who` to find some of them.
+Lists the church’s members and, on the first page, its open invitations. Give `query`, `who`, `roles` or another of the filters to find some of them.
 
 `gRPC lumora.platform.v1.PeopleService/List`
 
@@ -14,9 +14,15 @@ Owner or administrator · One request, one reply
 |---|---|
 | `church_id` string, required | The church’s id. |
 | `page_size` int32 | At most 200; 50 when 0. |
-| `page_token` string | The `next_page_token` of the page before, with the same `query` and `who`. Empty for the first. |
+| `page_token` string | The `next_page_token` of the page before, with the same filters and order. Empty for the first. |
 | `query` string | Part of a name or an email address, 2 to 100 characters. |
 | `who` PeopleFilter | Which members. |
+| `roles` list of Role | Those with any of these roles. Empty: whatever their roles. |
+| `campus_id` string | Those with a role that is limited to this campus, alone or among others. Together with `roles`, it is one of those that is. |
+| `whole_church` bool | Those with a role other than viewer that is for the whole church. Together with `roles`, it is one of those that is. |
+| `has_second_step` bool, one of these | Those who have a second step that counts here, or those who have none. No invitation is among either. |
+| `order` PeopleOrder | The order. Not set: by name. |
+| `page` int32 | Which page, counted from 1, in place of `page_token`. Past the end, you get the last one. The answer then says how many people there are. 0: by `page_token`. |
 
 ## Reply
 
@@ -24,7 +30,9 @@ Owner or administrator · One request, one reply
 |---|---|
 | `members` list of Member | The members. |
 | `next_page_token` string | Empty when there are no more. |
-| `invitations` list of Invitation | The open invitations, newest first, at most 200. On the first page only, and of those only the ones that `query` (by address) and `who` ask for. |
+| `invitations` list of Invitation | The open invitations, newest first, at most 200. Only on the first page, and only those your filters ask for. |
+| `total` int32, one of these | How many the question asks for, on every page. Set only when the request names a `page`. |
+| `page` int32 | Which page this is. 0 when the request named none. |
 
 ## Errors
 
@@ -35,7 +43,7 @@ Every error has a gRPC code and a reason. Where the code is `FAILED_PRECONDITION
 | `SIGN_IN_REFUSED` UNAUTHENTICATED | There is no token, or it is unknown, has ended, or is for another church. |
 | `ROLE_REQUIRED` PERMISSION_DENIED | Their role doesn’t allow it. |
 | `SECOND_STEP_REQUIRED` PERMISSION_DENIED | Their role allows it, once they pass a second step. |
-| `NOT_FOUND` NOT_FOUND | There is no such church. |
+| `NOT_FOUND` NOT_FOUND | There is no such church, or nothing with that id in it. |
 | `INVALID_ARGUMENT` INVALID_ARGUMENT | A field is missing or isn’t as it should be. `BadRequest` names it. |
 | `UNAVAILABLE` UNAVAILABLE | The server can’t answer now. Try again in a moment. |
 
@@ -51,6 +59,32 @@ Which members a list is of.
 | `PEOPLE_FILTER_EVERYONE` 1 | Everyone, by name. |
 | `PEOPLE_FILTER_STAFF` 2 | Those with a role other than viewer. |
 | `PEOPLE_FILTER_NOT_STAFF` 3 | Those who are viewers and nothing more. |
+
+### Role
+
+What someone may do at a church.
+
+| Value | What it means |
+|---|---|
+| `ROLE_UNSPECIFIED` 0 | Not set. |
+| `ROLE_OWNER` 1 | Everything, and chooses the other owners. |
+| `ROLE_ADMINISTRATOR` 2 | Runs the church: people, campuses, logging in and stream keys. Also everything the roles below do. |
+| `ROLE_MEDIA_MANAGER` 3 | Looks after messages, series and services. |
+| `ROLE_PRODUCER` 4 | Schedules, starts and ends services. |
+| `ROLE_OPERATOR` 5 | Starts and ends services on the day. |
+| `ROLE_PUBLISHER` 6 | Publishes messages, and takes them down. |
+| `ROLE_VIEWER` 7 | Logs in to watch. Enough for someone with no work here. |
+
+### PeopleOrder
+
+The order of a list that asks for some of the people.
+
+| Value | What it means |
+|---|---|
+| `PEOPLE_ORDER_UNSPECIFIED` 0 | Not set: by name. |
+| `PEOPLE_ORDER_NAME` 1 | By name. |
+| `PEOPLE_ORDER_NEWEST` 2 | Those who came to the church last, first. |
+| `PEOPLE_ORDER_OLDEST` 3 | Those who have been there longest, first. |
 
 ### Member
 
@@ -82,21 +116,6 @@ A church’s request that someone join it.
 | `expires_at` timestamp | When it ends. |
 | `invited_by_user_id` string | Who invited them. |
 | `limits` list of CampusLimit | Which of `roles` will be for some campuses only. |
-
-### Role
-
-What someone may do at a church.
-
-| Value | What it means |
-|---|---|
-| `ROLE_UNSPECIFIED` 0 | Not set. |
-| `ROLE_OWNER` 1 | Everything, and chooses the other owners. |
-| `ROLE_ADMINISTRATOR` 2 | Runs the church: people, campuses, logging in and stream keys. Also everything the roles below do. |
-| `ROLE_MEDIA_MANAGER` 3 | Looks after messages, series and services. |
-| `ROLE_PRODUCER` 4 | Schedules, starts and ends services. |
-| `ROLE_OPERATOR` 5 | Starts and ends services on the day. |
-| `ROLE_PUBLISHER` 6 | Publishes messages, and takes them down. |
-| `ROLE_VIEWER` 7 | Logs in to watch. Enough for someone with no work here. |
 
 ### CampusLimit
 
@@ -142,12 +161,20 @@ message ListPeopleRequest {
   string page_token = 3;
   string query = 4;
   PeopleFilter who = 5;
+  repeated Role roles = 6;
+  string campus_id = 7;
+  bool whole_church = 8;
+  optional bool has_second_step = 9;
+  PeopleOrder order = 10;
+  int32 page = 11;
 }
 
 message ListPeopleResponse {
   repeated Member members = 1;
   string next_page_token = 2;
   repeated Invitation invitations = 3;
+  optional int32 total = 4;
+  int32 page = 5;
 }
 ```
 

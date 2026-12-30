@@ -16,6 +16,8 @@ A volunteer sees less. In volunteer mode there are big buttons for the presets a
 
 ![Volunteer mode: the programme is large, with big buttons for five presets below it, scenes at the right, and buttons to end the stream and stop the recording.](/shots/live/volunteer.webp)
 
+Live can also [clean up a noisy microphone, suggest the camera for whoever is speaking, or hide faces](/live/ai). All of that is off until the lead switches it on.
+
 ## Try it without a camera
 
 When Live opens for the first time, choose **Use the sample show**. It plays sample footage that comes with the app, so everything but streaming works.

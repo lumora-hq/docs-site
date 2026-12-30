@@ -6,7 +6,7 @@ What to do when files are missing or half delivered, and how to save without los
 
 1. Read `manifest.json`. If there is none, the folder is not a notebook.
 2. For each entry in `pages` that is not also in `removedPages`, read the page’s `page.json` and
-   `ink.json` from its folder, and its `objects.json` if there is one.
+   `ink.json` from its folder, and its `objects.json` and `notes.json` if there are any.
 3. Sort the pages by `order`, then by id.
 
 Two things can be out of step, because a sync service may deliver a notebook one file at a
@@ -20,7 +20,7 @@ time, or keep one iPad’s manifest and another’s pages. A reader should cope 
   gave it wins.
 
 A file that is not valid JSON, an id that is not a UUID, a tool, pattern or weight that is not in
-the lists above, an object that is neither text nor a picture nor a cover: these are
+the lists above, an object that is neither text nor a picture nor a cover nor a link: these are
 errors. Name the file, and do not open the notebook as if it were whole.
 
 ## Saving a notebook

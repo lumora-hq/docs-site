@@ -6,7 +6,8 @@
 :HL["/icons/display.png","image"]
 :HL["/icons/comms.png","image"]
 :HL["/icons/platform.png","image"]
+:HL["/shots/comms/service.webp","image"]
 :HL["/shots/comms/headset.webp","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"comms/talk","s":["md","search.json","watch-api.json"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"GmDh4mYXIhleK0qFMYZ4s","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"EatstzuQdI_hBuiQD1L90","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

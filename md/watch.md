@@ -45,6 +45,7 @@ Anyone with an active membership is a member, and may watch what is for members.
 | Doing this | Needs |
 |---|---|
 | Add and change messages, upload | Owner, administrator or media manager |
+| Go over what AI drafted | Owner, administrator, media manager or publisher |
 | Publish and take down | Owner, administrator or publisher |
 
 Each page says which roles its call takes.

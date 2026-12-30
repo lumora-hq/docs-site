@@ -19,7 +19,9 @@ If two of a kind are on at once, screens show the one that began later.
 
 ## Put one up
 
-[StartOverride](/display/api/scheduling/start-override) needs four things:
+Under **Overrides**, press **New Message…** or **Emergency Message…**. Write it, choose the screens and how long it stays, and press **Continue…**. It asks once more before it goes up.
+
+In a script, [StartOverride](/display/api/scheduling/start-override) needs four things:
 
 - **Words.** A title of up to 120 characters, a body of up to 500, or both. There are no pictures, so a screen has nothing to download first.
 - **Screens.** Whole groups in `group_ids`, single screens in `device_ids`, or both.
@@ -30,7 +32,7 @@ A `reason` isn’t needed, and never shows on a screen. It is kept in the histor
 
 ## Take it down
 
-It goes away by itself when its time is over. The screen sees to that, even without a network. To end it sooner, call [CancelOverride](/display/api/scheduling/cancel-override) with its `id`.
+It goes away by itself when its time is over. The screen sees to that, even without a network. To end it sooner, press **End Now** (**End now** in the console), or call [CancelOverride](/display/api/scheduling/cancel-override) with its `id`.
 
 **A screen that is offline**
 

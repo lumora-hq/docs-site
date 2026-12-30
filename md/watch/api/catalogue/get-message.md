@@ -59,6 +59,10 @@ The message.
 | `summary` object | The message in short. Left out when there is none, or when the message is for members only and you sent no member’s token. |
 | `summary.summary` text | The summary. |
 | `summary.questions` list of text | Questions for a small group. |
+| `sermon_pages` object | The preacher’s pages, to read beside the recording. Left out when there are none published, or when the message is for members only and you sent no member’s token. |
+| `sermon_pages.format` text | Always `pdf` for now. Take one you don’t know for no pages. |
+| `sermon_pages.pages` number | How many pages it has. |
+| `sermon_pages.uri` text | Where the file is, as a path from the server’s root. Other pages have another address. |
 | `related` list | Messages like this one, best first, at most eight. Left out when the church does not have this on. |
 | `related[].media_item_id` text | The other message’s id. |
 | `related[].scripture` text | The chapter of the Bible both are on. Left out when there is none. |
@@ -160,6 +164,11 @@ let (data, _) = try await URLSession.shared
     "questions": [
       "When have you helped build something with others?"
     ]
+  },
+  "sermon_pages": {
+    "format": "pdf",
+    "pages": 6,
+    "uri": "api/v1/churches/harbor-light/media/advent-3/sermon-pages/01a2861c-82c2-7232-a697-d82b23364521.pdf"
   },
   "related": [
     {

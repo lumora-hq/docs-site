@@ -1,8 +1,8 @@
 # Use it with Present
 
-On the same network, Present can put your page on the room’s screens, find Bible passages for you and send you quiet messages.
+On the same network, Present can put your page on the room’s screens, let you draw over a slide, find Bible passages for you and send you quiet messages.
 
-## Pair the iPad
+## Pair your device
 
 **Show a code in Present**
 
@@ -10,11 +10,11 @@ On the Mac, open **Settings › Phones and tablets** and choose **Pair a device�
 
 **Scan it**
 
-In Teach, open **More**, find **Lumora Present** and scan the QR code. You can also type the address and the code.
+In Teach, open **More** and choose **Connect to Present…**, then **Scan the QR code**. You can also type the address and the code. On a Mac, type them: Teach doesn’t scan there.
 
 **Approve it on the Mac**
 
-Check that both show the same verification number, then approve the iPad.
+Check that both show the same verification number, then approve the device.
 
 ## Put your page on the screens
 
@@ -22,22 +22,46 @@ Switch on **Offer My Page to Present** in **More**. The producer now sees your p
 
 ![Lumora Present on the Mac. A line at the top says that Pastor’s iPad’s page is on the screens and covers the slides, with a button to take it off.](/shots/present/page-on-screens.webp)
 
+## Draw over the slide
+
+You can write on the slide that the room is looking at. Underline a phrase of the reading, or circle a place on the map.
+
+**Open the slide**
+
+In Teach, choose **More › Draw over the Slide**. You see the slide that is on the room’s screens, and only you see what you draw.
+
+**The producer puts it on**
+
+In Present, the producer opens **Notebook Help** and chooses **Show on screens**. The room sees Present’s own slide with your ink on it. **Take off screens** ends it.
+
+![Draw over the Slide in Teach: the Psalm 23 slide from Present, with some words underlined and two circled by hand, and a red edge round it.](/shots/teach/slide.webp)
+
+A drawing belongs to its slide. When the slide changes, the ink goes with it, and it is there again when the slide comes back. **Clear** removes it. It is in no notebook unless you touch **Keep as a Page**, which adds the slide and your ink as the last page. **Done** brings you back to your own page.
+
+A video or a moving background isn’t in the picture you draw on. The room does see it.
+
+This needs the newest Lumora Present. With an older one, Teach says **Needs a newer Lumora Present on the Mac.**
+
+**New, and not tried in a service**
+
+Rehearse it with your own slides and projector first.
+
 ## Add a Bible passage
 
-Choose **Add › Bible Passage** and type a reference, such as `Psalm 23:1-4`. For another translation, type its short name after it: `John 3:16-18 ASV`. The words come from the Bibles in Present.
+Teach has [the King James Version](/teach/on-the-page#a-bible-passage) of its own. Paired with Present, it asks your church’s Bibles there first.
 
-![The Bible Passage sheet in Teach: the reference Psalm 23:1-4, a switch for verse numbers, and the words of the passage.](/shots/teach/passage-sheet.webp)
+Choose **Add › Bible Passage** and type a reference, such as `Psalm 23:1-4`. For another translation, type its short name after it: `John 3:16-18 ASV`. If Present can’t be reached, the words come from the King James Version in the app, and the sheet says so.
 
 ## Get messages from the producer
 
-A message such as “5 minutes left” shows at the top for you alone. **Got it** puts it away and tells the producer. If a timer is running, it shows in the corner.
+A message such as “5 minutes left” shows at the top for you alone. **Got it** puts it away and tells the producer. If the producer’s timer is running, it shows in the corner.
 
 ![A page in Teach with a small message at the top, 5 minutes left, and a button that says Got it.](/shots/teach/message.webp)
 
 ## Ask for help
 
-Touch **Ask for Help**, and the producer can add a page to your notebook, or remove a slip of the pen, from their desk. You can switch this off.
+Touch **Ask for Help**, and the producer can add a page to your notebook, or remove a slip of the pen, from their desk. To stop this, switch off **Let the Producer Help** in **More**.
 
 ## Move the slides
 
-If the operator lets the iPad do so, Teach also has buttons for the next slide and the one before. When the church lets one device control at a time, touch **Take Control** first.
+If the operator lets your device do so, Teach also has buttons for the next slide and the one before. When the church lets one device control at a time, touch **Take Control** first.

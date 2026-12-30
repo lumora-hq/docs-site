@@ -6,7 +6,9 @@ Screens can change by themselves with the service, and show the slide that is on
 
 **Link the Mac app to Present**
 
-In Lumora Display on a Mac, choose **Lumora Present** in the sidebar and pair with it, on the same Mac or on the network. It joins as a viewer, so it can’t control anything there. Keep the app open: it is what tells the screens.
+In Lumora Display on a Mac, an editor or an administrator chooses **Lumora Present** at the bottom of the sidebar, then the Present to follow: on the same Mac, on the network, or by its address.
+
+In Present, open Settings › Phones and tablets and choose **Pair a device…**. If both are on one Mac, **Let apps on this Mac connect** must be on, under **Advanced**. Type the code into Display and approve it in Present, as **Viewer**. Display only looks, and can’t control anything there.
 
 **Say what each group shows**
 
@@ -16,6 +18,10 @@ An administrator opens a group, turns on **Follow Lumora Present**, and picks a 
 
 The rules and their playlists go to the screens like everything else. Until then, nothing follows.
 
+**Keep the app open**
+
+The Mac app is what tells the screens. It does so while an editor or an administrator is logged in. If it closes, the screens go back to what they usually show within a minute.
+
 ## Which rule holds
 
 While an item is on, the screen looks for the first rule whose words are in the item’s title or in the heading above it. Capitals don’t matter. If there is none, the rule for before, during or after holds.
@@ -24,7 +30,22 @@ While an item is on, the screen looks for the first rule whose words are in the 
 - **During** is while Present is presenting.
 - **After** is the hour after that.
 
+A plan that starts more than three hours from now, or started more than six hours ago, counts as a rehearsal. Nothing follows it until someone presents.
+
 A rule that can’t be shown is passed over, such as live slides when there is no slide. If none is left, the screen shows what it would without a service. A [message](/display/messages) goes over all of it.
+
+## Live slides, videos and timers
+
+- **Live slides** fill the screen. Black in the room is black here, and clear leaves only the background.
+- **Moving backgrounds and videos** play on each screen itself, in step with the room and without sound. The Mac app brings the files of the loaded plan ahead of time. Load the plan early: until a file is there, the screen shows a still picture of the slide.
+- **A part of a layout.** Add **Live slide** to show the slide beside other things, such as a clock.
+- **A countdown** can count with a timer in Present. In the countdown’s settings, choose **A timer in Lumora Present** and give the timer’s name, or leave it empty for the first that counts down.
+
+A lower third, a page from Lumora Teach and the room’s camera don’t come along.
+
+**Not tried in a real service yet**
+
+This has run on one Mac, with Present’s own server and a made-up church. It hasn’t been tried between two computers, on a Raspberry Pi, or with a church’s own long videos.
 
 ## What the screens are told
 

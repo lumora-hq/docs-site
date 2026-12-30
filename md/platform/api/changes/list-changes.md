@@ -1,6 +1,6 @@
 # AuditService.ListChanges
 
-Lists who changed what at the church, newest first. Things that changed nothing, such as someone logging in to an app, are left out.
+Lists who changed what at the church, newest first unless you ask otherwise: all of it, or what one person did, in one part of the church, between two times. Things that changed nothing, such as someone logging in to an app, are left out.
 
 `gRPC lumora.platform.v1.AuditService/ListChanges`
 
@@ -14,14 +14,20 @@ Owner or administrator · One request, one reply
 |---|---|
 | `church_id` string, required | The church’s id. |
 | `page_size` int32 | How many to answer with: 50 if not set, and 100 at most. |
-| `page_token` string | `next_page_token` of the page before. |
+| `page_token` string | The `next_page_token` of the page before, or the `previous_page_token` of the page after, with the same filters and order. Empty for the first. |
+| `area` ChangeArea | Only changes to this part of the church. Not set: any. |
+| `by_user_id` string | Those this person made, whether or not they are still at the church. Empty: whoever made them. |
+| `from` timestamp | Those made at or after this. Not set: from the church’s beginning. |
+| `until` timestamp | Those made before this. Not set: until now. |
+| `oldest_first` bool | Whether the oldest come first. |
 
 ## Reply
 
 | Field | What it is |
 |---|---|
-| `changes` list of Change | The changes, newest first. |
+| `changes` list of Change | The changes, newest first unless you asked for the oldest. |
 | `next_page_token` string | Asks for the page after this one. Empty on the last. |
+| `previous_page_token` string | Asks for the page before this one, in the same order. Empty on the first. Where less than a page is before it, that is the first page. |
 
 ## Errors
 
@@ -32,11 +38,26 @@ Every error has a gRPC code and a reason. Where the code is `FAILED_PRECONDITION
 | `SIGN_IN_REFUSED` UNAUTHENTICATED | There is no token, or it is unknown, has ended, or is for another church. |
 | `ROLE_REQUIRED` PERMISSION_DENIED | Their role doesn’t allow it. |
 | `SECOND_STEP_REQUIRED` PERMISSION_DENIED | Their role allows it, once they pass a second step. |
-| `NOT_FOUND` NOT_FOUND | There is no such church. |
+| `NOT_FOUND` NOT_FOUND | There is no such church, or nothing with that id in it. |
 | `INVALID_ARGUMENT` INVALID_ARGUMENT | A field is missing or isn’t as it should be. `BadRequest` names it. |
 | `UNAVAILABLE` UNAVAILABLE | The server can’t answer now. Try again in a moment. |
 
 ## Types
+
+### ChangeArea
+
+What part of a church a change was made to.
+
+| Value | What it means |
+|---|---|
+| `CHANGE_AREA_UNSPECIFIED` 0 | Not set: any part. In an answer, a change this server has no words for. |
+| `CHANGE_AREA_PEOPLE` 1 | Its members, their invitations and sessions, and its groups. |
+| `CHANGE_AREA_CAMPUSES` 2 | Its campuses. |
+| `CHANGE_AREA_IDENTITY` 3 | How people log in, connected apps and directories. |
+| `CHANGE_AREA_SERVICES` 4 | Its schedule, and the stream keys. |
+| `CHANGE_AREA_PLANS` 5 | Its plans and templates. |
+| `CHANGE_AREA_MEDIA` 6 | Messages and what AI drafted of them, speakers, series and collections. |
+| `CHANGE_AREA_CHURCH` 7 | The church itself: its details and settings, exports, stopping it. |
 
 ### Change
 
@@ -127,11 +148,17 @@ message ListChangesRequest {
   string church_id = 1;
   int32 page_size = 2;
   string page_token = 3;
+  ChangeArea area = 4;
+  string by_user_id = 5;
+  google.protobuf.Timestamp from = 6;
+  google.protobuf.Timestamp until = 7;
+  bool oldest_first = 8;
 }
 
 message ListChangesResponse {
   repeated Change changes = 1;
   string next_page_token = 2;
+  string previous_page_token = 3;
 }
 ```
 

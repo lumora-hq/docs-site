@@ -4,19 +4,21 @@ Get someone’s attention without a voice, speak with one person alone, and show
 
 ## Send a cue
 
-A cue is a few words, shown large on someone’s screen. Press the bell beside a person. For a whole channel, open the three dots on its key; that needs a director or an administrator.
+A cue is a few words over someone’s window, whatever page they are on. Press the bell on a person’s tile, or **Cue** in the bar at the bottom. Directors and administrators can cue a whole channel too: choose it under **Cue**, or open the three dots on its key.
 
 ![The sheet Cue Priya Nair, with the buttons Stand by, Go, Talk to me, Wrap up, One minute and Hold, and a field for words of your own.](/shots/comms/cue.webp)
 
-It goes away after ten seconds, so that nobody acts on an old one. It makes no sound. An iPhone shakes.
+It shows as a small card at the top, over no key and no face. **Got It** puts it away. It goes by itself after ten seconds, so that nobody acts on an old one. It makes no sound. An iPhone shakes, and on a Mac the Dock icon jumps if another app is in front.
+
+![The Intercom with two light cards at the top of the window. Each has the words of a cue, who sent it, and the button Got It. The faces and the talk keys are all in sight below them.](/shots/comms/cue-card.webp)
 
 ## Call one person
 
-Press the phone beside their name. It rings for up to 45 seconds, without a sound. Once they answer, a key for the two of you comes first in the Intercom, and Space talks to them. Nobody else hears it. When you end the call, the channel you had before is chosen again.
+Press the phone on their tile. It rings for up to 45 seconds, without a sound. They see a card with **Answer** and **Decline**. Once they answer, a key for the two of you comes first in the Intercom, and Space talks to them. Nobody else hears it. When you end the call, the channel you had before is chosen again.
 
 ## Show who is live
 
-Whoever has a camera sees at the top of their Intercom whether it is **LIVE** or **NEXT**. Directors and administrators see all cameras.
+Whoever has a camera sees at the top of their Intercom whether it is **LIVE** or **NEXT**. Directors and administrators see it on the tile of whoever has that camera.
 
 ![The Tally page: Camera 1 has a red edge and says LIVE, Camera 2 is off, and Camera 3 has a dashed cyan edge and says NEXT.](/shots/comms/tally.webp)
 

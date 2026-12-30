@@ -12,7 +12,7 @@ The same intercom in a volunteer’s hand, with only the channels that are their
 - **Cues and calls shake an iPhone** and make no sound.
 - **Text follows the size** you chose in the system’s settings.
 
-An iPad has room for the people beside the keys. An iPad doesn’t shake, so whoever uses one has to look at it now and then.
+On an iPhone, the people are behind the button at the top. An iPad held wide shows them beside the keys. An iPad doesn’t shake, so whoever uses one has to look at it now and then.
 
 ## Without a headset
 
@@ -20,4 +20,4 @@ An iPhone then uses its earpiece, as for a phone call. An iPad stays silent unti
 
 ## What only the Mac does
 
-An iPhone or iPad can’t be the intercom. Channels, people, devices and tally are set up on a Mac. Directors and administrators find how every station is doing under Settings.
+An iPhone or iPad can’t be the intercom. Channels, people, devices, bridges and tally are set up on a Mac. Directors and administrators find how every station is doing in Settings, under **Stations**. The warnings with a button that mends them, and the AI suggestions, are on the Mac only.

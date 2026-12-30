@@ -16,6 +16,7 @@ Owner or administrator · One request, one reply
 | `directory_id` string, required | The directory’s id. |
 | `page_size` int32 | At most 200; 50 when 0. |
 | `page_token` string | `next_page_token` of the page before; empty for the first. |
+| `page` int32 | Which page, counted from 1, in place of `page_token`: the last one, if there are fewer. The answer then says how many there are. 0: by `page_token`. |
 
 ## Reply
 
@@ -23,6 +24,8 @@ Owner or administrator · One request, one reply
 |---|---|
 | `people` list of DirectoryPerson | The people, by the name they have there. |
 | `next_page_token` string | Empty when there are no more. |
+| `total` int32, one of these | How many people it names. Set only when the request names a `page`. |
+| `page` int32 | Which page this is. 0 when the request named none. |
 
 ## Errors
 
@@ -87,11 +90,14 @@ message ListDirectoryPeopleRequest {
   string directory_id = 2;
   int32 page_size = 3;
   string page_token = 4;
+  int32 page = 5;
 }
 
 message ListDirectoryPeopleResponse {
   repeated DirectoryPerson people = 1;
   string next_page_token = 2;
+  optional int32 total = 3;
+  int32 page = 4;
 }
 ```
 

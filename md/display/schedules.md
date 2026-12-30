@@ -19,7 +19,9 @@ If two schedules are on at once, the higher `priority` wins. If those are the sa
 
 ## Write a rule
 
-This one plays every Sunday from 8:00 to 12:45, from 3 January 2027 on:
+In the Mac app, press the plus under **Schedules**, choose a playlist, groups, days and times, and publish.
+
+In a script, a rule looks like this. This one plays every Sunday from 8:00 to 12:45, from 3 January 2027 on:
 
 ```json
 {

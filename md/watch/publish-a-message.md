@@ -30,6 +30,11 @@ The server checks the file and makes the versions the TVs play. [Read the messag
 
 ![A message on Android TV: its title, date, speaker and passage, a button to resume, and its chapters below.](/shots/watch/androidtv-message.webp)
 
+## Put more with it
+
+- [Sermon pages](/watch/sermon-pages): the preacher’s pages, as a PDF to read on the TV.
+- [Captions, chapters and a picture](/platform/ai), which the server can draft from the recording.
+
 ## If someone else is editing
 
 A message has a `version`. Send the one you read as `expected_version`. If someone changed the message since, you get `409` and `version_moved`, and nothing is overwritten.

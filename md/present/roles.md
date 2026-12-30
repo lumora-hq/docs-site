@@ -8,7 +8,7 @@ Each role can do what the ones above it can. Ask for the least your app needs. T
 
 | Role | Adds |
 |---|---|
-| Viewer | See the slides, the plan, the library and the status. Offer a notebook or a page to write on. |
+| Viewer | See the slides, the plan, the library and the status. Offer a notebook, a page to write on or a drawing over the slide. |
 | Presenter | Next, Previous, GoToSlide and Start |
 | Operator | Stop, black, clear, freeze, messages, media and timers |
 | Producer | Load a plan, and change it |

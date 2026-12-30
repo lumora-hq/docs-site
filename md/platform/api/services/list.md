@@ -1,6 +1,6 @@
 # LiveEventService.List
 
-Lists the church’s services by start time. Without `from`, it begins thirty days ago.
+Lists the church’s services by start time, all or those at one campus, of one kind or with words in the title. Without `from`, it begins thirty days ago.
 
 `gRPC lumora.platform.v1.LiveEventService/List`
 
@@ -19,7 +19,12 @@ Any role but viewer and publisher · One request, one reply
 | `to` timestamp | Those that start before this. Not set: no end. |
 | `include_cancelled` bool | Whether cancelled ones are listed too. |
 | `page_size` int32 | At most 200; 50 when 0. |
-| `page_token` string | `next_page_token` of the page before; empty for the first. |
+| `page_token` string | `next_page_token` of the page before, asked for with the same filters; empty for the first. |
+| `campus_id` string | Only those at this campus, alone or among others. Empty: wherever they are. |
+| `kind` LiveEventKind | Not set: of every kind. |
+| `visibility` Visibility | Not set: whoever may watch. |
+| `query` string | Part of the title, in any case: at most 100 characters, on one line. No character stands for others. Empty: whatever the title. |
+| `latest_first` bool | Whether the latest comes first. A `page_token` belongs to the order it was given in. |
 
 ## Reply
 
@@ -37,11 +42,33 @@ Every error has a gRPC code and a reason. Where the code is `FAILED_PRECONDITION
 | `SIGN_IN_REFUSED` UNAUTHENTICATED | There is no token, or it is unknown, has ended, or is for another church. |
 | `ROLE_REQUIRED` PERMISSION_DENIED | Their role doesn’t allow it. |
 | `SECOND_STEP_REQUIRED` PERMISSION_DENIED | Their role allows it, once they pass a second step. |
-| `NOT_FOUND` NOT_FOUND | There is no such church. |
+| `NOT_FOUND` NOT_FOUND | There is no such church, or nothing with that id in it. |
 | `INVALID_ARGUMENT` INVALID_ARGUMENT | A field is missing or isn’t as it should be. `BadRequest` names it. |
 | `UNAVAILABLE` UNAVAILABLE | The server can’t answer now. Try again in a moment. |
 
 ## Types
+
+### LiveEventKind
+
+What a service is.
+
+| Value | What it means |
+|---|---|
+| `LIVE_EVENT_KIND_UNSPECIFIED` 0 | Not set: a service. |
+| `LIVE_EVENT_KIND_SERVICE` 1 | A service. |
+| `LIVE_EVENT_KIND_REBROADCAST` 2 | One that is shown again. |
+| `LIVE_EVENT_KIND_SPECIAL` 3 | A special event. |
+
+### Visibility
+
+Who may watch a live event.
+
+| Value | What it means |
+|---|---|
+| `VISIBILITY_UNSPECIFIED` 0 | Not set. |
+| `VISIBILITY_PUBLIC` 1 | Anyone. |
+| `VISIBILITY_UNLISTED` 2 | Anyone with the link; never listed. |
+| `VISIBILITY_MEMBERS` 3 | Members of the church who are logged in. |
 
 ### LiveEvent
 
@@ -89,17 +116,6 @@ Where a service is in its life.
 | `PLAYBACK_STATE_FAILED` 6 | Its stream failed. |
 | `PLAYBACK_STATE_CANCELLED` 7 | Called off. |
 
-### LiveEventKind
-
-What a service is.
-
-| Value | What it means |
-|---|---|
-| `LIVE_EVENT_KIND_UNSPECIFIED` 0 | Not set: a service. |
-| `LIVE_EVENT_KIND_SERVICE` 1 | A service. |
-| `LIVE_EVENT_KIND_REBROADCAST` 2 | One that is shown again. |
-| `LIVE_EVENT_KIND_SPECIAL` 3 | A special event. |
-
 ### Audience
 
 Whom a service is for. A Kids profile shows only the family ones.
@@ -109,17 +125,6 @@ Whom a service is for. A Kids profile shows only the family ones.
 | `AUDIENCE_UNSPECIFIED` 0 | Not set: everyone. |
 | `AUDIENCE_EVERYONE` 1 | Everyone. |
 | `AUDIENCE_FAMILY` 2 | Families too. |
-
-### Visibility
-
-Who may watch a live event.
-
-| Value | What it means |
-|---|---|
-| `VISIBILITY_UNSPECIFIED` 0 | Not set. |
-| `VISIBILITY_PUBLIC` 1 | Anyone. |
-| `VISIBILITY_UNLISTED` 2 | Anyone with the link; never listed. |
-| `VISIBILITY_MEMBERS` 3 | Members of the church who are logged in. |
 
 grpcurl:
 
@@ -146,6 +151,11 @@ message ListLiveEventsRequest {
   bool include_cancelled = 4;
   int32 page_size = 5;
   string page_token = 6;
+  string campus_id = 7;
+  LiveEventKind kind = 8;
+  Visibility visibility = 9;
+  string query = 10;
+  bool latest_first = 11;
 }
 
 message ListLiveEventsResponse {

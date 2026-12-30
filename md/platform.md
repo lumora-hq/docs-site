@@ -2,20 +2,21 @@
 
 Platform is the server a church runs. It keeps the people, the messages and the schedule, and has a web console to run them from.
 
-![The web console’s Media page: a list of messages by month with pictures, and the chosen message’s details beside it](/shots/platform/media.webp)
+![The web console’s Media page: one message with three drafts that wait to be gone over, then the rest by month with their pictures](/shots/platform/media.webp)
 
-## One server, four APIs
+## One server, five APIs
 
 There is no central address. Each church has its own server, or shares one, and everything is under the church’s id. One port answers all of it.
 
 | For | API | Where |
 |---|---|---|
 | Running the church: people, roles, campuses, services, settings | Admin API, `lumora.platform.v1`, gRPC | Here |
+| Planning a service: times, run sheets and what is published | `lumora.plan.v1`, gRPC | Here, under [Plans](/platform/plan-a-service) |
 | Bringing people in from a directory | SCIM 2.0, `/scim/v2/<church>` | Here, under “Directory” |
 | Watching, and keeping the messages | JSON, `/api/v1` | [Watch](/watch) |
 | Streaming a service from the booth | `lumora.live.v1`, gRPC | [Live](/live) |
 
-The server also logs people in to a church’s other apps, by [OpenID Connect](/platform/log-in-with-lumora).
+The server can also [draft captions, chapters and titles](/platform/ai) from a recording, with models that run on it. It logs people in to a church’s other apps, by [OpenID Connect](/platform/log-in-with-lumora).
 
 Harbor Light is an invented church that the examples use. Its id is `harbor-light`, and `watch.harborlight.example` stands for its server.
 
@@ -51,9 +52,9 @@ A person’s roles decide. Each call’s page says which it takes.
 |---|---|
 | Owner | Everything, and choosing the other owners |
 | Administrator | People, campuses, logging in, connected apps and stream keys |
-| Media manager | Messages, series and services |
-| Producer | Scheduling, starting and ending services |
-| Operator | Starting and ending services on the day |
+| Media manager | Messages, series, services and plans |
+| Producer | Planning, scheduling, starting and ending services |
+| Operator | Starting and ending services on the day, and reading what is published of their plans |
 | Publisher | Publishing messages and taking them down |
 | Viewer | Watching. The console calls this “Member” |
 

@@ -2,9 +2,9 @@
 
 A notebook is a folder of ordinary files. With this description and a JSON parser you can read one, or write one, without Lumora Teach.
 
-The church owns its notebooks, so nothing in one needs this app to be understood. And a notebook changed on two iPads has to come back together with no ink lost, so [everything in it merges by a written rule](/teach/merging).
+The church owns its notebooks, so nothing in one needs this app to be understood. And a notebook changed on two devices has to come back together with no ink lost, so [everything in it merges by a written rule](/teach/merging).
 
-This is format version 3. Version 2 added typed text and pictures, and version 3 covers.
+This is format version 4. Version 2 added typed text and pictures on a page, version 3 covers, and version 4 links between pages and the speaker’s own notes. A notebook is written as the lowest version that has what is in it: one of ink alone is still version 1.
 
 ## The folder
 
@@ -19,7 +19,8 @@ Romans 8.lumoranotebook/
     <page id>/
       page.json                 the page's size and paper
       ink.json                  the page's strokes, and the ids of erased strokes
-      objects.json              the page's text, pictures and covers, if it has ever had any
+      objects.json              the page's text, pictures, covers and links, if it has ever had any
+      notes.json                the speaker's own notes about the page, if it has ever had any
   assets/                       the images and PDFs the pages show, and any audio
 ```
 
@@ -61,8 +62,11 @@ accepts three, and takes alpha as 1.
 
 Every file has `formatVersion`: the lowest version of this
 format that has everything in the file. `page.json` and `ink.json` have not changed since version
-1 and say `1`. `objects.json` came with version 2 and says `2`, or `3` if there is a cover in it.
-The manifest says the highest that any page’s `objects.json` does, and `1` if no page has one. So
+1 and say `1`. `objects.json` came with version 2 and says `2`, or `3` if there is a cover in it, or
+`4` if there is a link. `notes.json` came with version 4 and says `4`.
+The manifest says the highest that any page’s `objects.json` does, and `1` if no page has one. Notes
+do not raise it: a program that does not know `notes.json` leaves the file as it is and shows the
+page as it should be, so it has no need to refuse the notebook. So
 an app that knows only version 1 opens a notebook of ink alone, and refuses one it would show with
 things missing; and one that knows only version 2 refuses a notebook with covers, which it would
 otherwise show with what they hide in plain view. Once the last cover is removed it can open the
@@ -81,7 +85,7 @@ new version. See [Changing the format](/teach/notebook-files#changing-the-format
 | Key | Value |
 |---|---|
 | `format` | Always `"org.lumora.teach.notebook"`. It says what the file is. |
-| `formatVersion` | `3` if there is a cover on any page, otherwise `2` if any page has an `objects.json`, otherwise `1`. Required. |
+| `formatVersion` | `4` if there is a link on any page, otherwise `3` if there is a cover, otherwise `2` if any page has an `objects.json`, otherwise `1`. Required. |
 | `id` | The notebook’s id. Required. |
 | `title` | The notebook’s title. Empty if missing. |
 | `titleModified` | When the title was last changed. |
@@ -143,6 +147,6 @@ know when it saves the file again.
 
 Anything else needs a new `formatVersion`: a new tool or paper pattern, a new kind of object or
 of file a page cannot be shown without, a change to what an existing key means. That is why text
-and pictures made version 2, and covers version 3. An app that sees a
+and pictures made version 2, covers version 3, and links version 4. An app that sees a
 version newer than it knows refuses the notebook and asks to be updated, which is what keeps an
 old app from damaging a new notebook.

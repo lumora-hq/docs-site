@@ -2,9 +2,13 @@
 
 Files go by plain HTTP. Send one, and use the id you get back in a layout.
 
-## Send a file
+## In the Mac app
 
-The body is the file itself. Its name goes in the address. You need an editor’s log-in, with the same `cookie` and `origin` as [every other call](/display#make-your-first-call).
+Drop files on the **Assets** page, or press **Add**. They are ready to use in a layout.
+
+## Send a file from a script
+
+The body is the file itself. Its name goes in the address. You need an editor’s log-in, with the same `cookie` and `origin` as [every other call](/display/use-the-api#make-your-first-call).
 
 ```bash
 curl -X POST -T picnic.jpg \

@@ -30,7 +30,7 @@ It shows a code of six letters and numbers. The code lasts ten minutes, then a n
 
 **Enter the code**
 
-In the console, an administrator goes to **Screens**, adds a screen and types the code. The console says what kind of player shows it, so you can see that it is the right one.
+In the Mac app or the console, an administrator goes to **Screens**, presses **Add Screen** and types the code. It says what kind of player shows the code, so you can see that it is the right one.
 
 **Name it and pick a group**
 
@@ -44,11 +44,13 @@ A screen keeps all it needs on its own disk. Without the server it goes on with 
 
 ## See how screens are doing
 
-[ListDevices](/display/api/fleet/list-devices) gives each screen’s state and its last report. A screen is `online` when the server heard from it in the last 45 seconds.
+**Health** lists every screen, those with trouble first. In a script, [ListDevices](/display/api/fleet/list-devices) gives each screen’s state and its last report. A screen is `online` when the server heard from it in the last 45 seconds.
 
 ![The Health page in the Mac app. Three screens to look at: one offline for 5 hours, one whose video stopped, one with little storage left. Four screens are well.](/shots/display/health.webp)
 
-To find out which screen is which, send it `COMMAND_KIND_IDENTIFY` with [SendCommand](/display/api/fleet/send-command): it shows its name for ten seconds. `COMMAND_KIND_RELOAD` starts its picture again. `COMMAND_KIND_REBOOT` restarts the computer, if the player was allowed to.
+In the Mac app, choose a screen under **Screens**. **Show Its Name on It** tells you which one it is, and **Start Its Picture Again** helps when a picture is stuck.
+
+In a script, send it `COMMAND_KIND_IDENTIFY` with [SendCommand](/display/api/fleet/send-command), and it shows its name for ten seconds. `COMMAND_KIND_RELOAD` starts its picture again. `COMMAND_KIND_REBOOT` restarts the computer, if the player was allowed to.
 
 ## Move it, or remove it
 

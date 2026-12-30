@@ -47,13 +47,14 @@ the later date gives the value and the date:
 | a page’s `paper`, as a whole | `paperModified` |
 | an object’s `order` | `orderModified` |
 | an object’s `frame` | `frameModified` |
-| an object’s `text`, `picture` or `cover`, as a whole | `contentModified` |
+| an object’s `text`, `picture`, `cover` or `link`, as a whole | `contentModified` |
+| a page’s notes, the `text` in `notes.json` | `textModified` |
 
 An object’s frame and content have a date each, so that text moved on one iPad and reworded on
 the other comes back moved and reworded.
 
 If the dates are equal and the values differ, the value that sorts later as text wins, compared
-byte by byte. For `title` and `order` the text is the value itself. For `size`, `paper` and
+byte by byte. For `title`, `order` and the notes the text is the value itself. For `size`, `paper` and
 `frame` it is the value as this format writes it on one line with no spaces, such as
 `{"height":720,"width":1280}`, and for an object’s content it is that of an object with the one
 key, such as `{"picture":{"asset":"map.png","fit":"fit"}}`. Which value wins a tie is of no importance. That every iPad picks

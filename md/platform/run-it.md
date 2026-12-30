@@ -76,6 +76,12 @@ console.harborlight.example {
 
 Over the internet, stream by RTMPS. SRT and RTMP would show the stream key to anyone on the way.
 
+On a server with many churches, each one’s console can have [an address of its own](/platform/use-the-console#an-address-for-each-church).
+
+## Let it draft captions
+
+The server can draft captions, chapters and more from a recording, once you [give it the models](/platform/ai#give-the-server-the-models). It has none to begin with, and does without.
+
 ## Keep copies
 
 The church’s data is in Docker volumes: `db` for the database, `media` for recordings, and `keys` for the server’s keys. Back up all three, and keep the keys apart from the database.

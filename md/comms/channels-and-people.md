@@ -22,11 +22,11 @@ An administrator does this on a Mac, under **Set up**. Changes are saved as you 
 |---|---|
 | Member | Talk and listen on the channels they are given, send a cue to a person, and call someone |
 | Director | Also send cues to whole channels, and see how every station is doing |
-| Administrator | Also set up channels, people, devices and which camera is live |
+| Administrator | Also set up channels, people, devices, bridges and which camera is live |
 
 ## Who may talk
 
-![The People page: a row for each of ten people and a column for each of six channels. In each place are an ear and a microphone, lit where that person may listen or talk.](/shots/comms/people.webp)
+![The People page: a row for each person and a column for each of six channels. In each place are an ear and a microphone, lit where that person may listen or talk.](/shots/comms/people.webp)
 
 Each person has an ear and a microphone for each channel. Press them to light them or put them out. The intercom itself holds to this, not only the app: what someone may not hear is never sent to them.
 
