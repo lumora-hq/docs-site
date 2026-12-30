@@ -18,6 +18,11 @@ A volunteer sees less. In volunteer mode there are big buttons for the presets a
 
 Live can also [clean up a noisy microphone, suggest the camera for whoever is speaking, or hide faces](/live/ai). All of that is off until the lead switches it on.
 
+## Follow a guide
+
+- [Show lyrics on a livestream](/live/lyrics-on-a-livestream), over the camera, with Lumora Present.
+- [Stream to your own server](/live/stream-to-your-own-server), so that people can watch in your church’s own TV app.
+
 ## Try it without a camera
 
 When Live opens for the first time, choose **Use the sample show**. It plays sample footage that comes with the app, so everything but streaming works.

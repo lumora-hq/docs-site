@@ -6,7 +6,7 @@ Present runs the slides on the church’s Mac. Learn to use it, or build an app 
 
 ## If you run the service
 
-- [Bring in your songs](/present/import-songs) from the program you use now.
+- [Move your songs over](/present/move-your-songs) from the program you use now, step by step.
 - [Use AI help](/present/ai) to lay out lyrics, make sermon slides and find songs, on your own Mac.
 - [Listen and show captions](/present/listening) while the service is on.
 - [Help a speaker with Teach](/present/help-a-speaker): put their page on the screens, or let them draw on the slide.
