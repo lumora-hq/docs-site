@@ -42,6 +42,8 @@ While the screen is locked, **Notebook** and **Help** are put away.
 
 ## Speak from it
 
+[Preach from an iPad](/teach/preach-from-an-ipad) goes through all of it in one page, from the first words to sharing the pages.
+
 [Connect a screen](/teach/show-the-room), and the room sees the page and nothing else. For you alone there are [private notes and a timer](/teach/notes-and-timer), and you can [record what you say](/teach/record). With Lumora Present on the same network, you can also [draw over its slides](/teach/with-present#draw-over-the-slide).
 
 ## Give them something to take home
