@@ -30,6 +30,8 @@ Display shows welcomes, notices and live slides on the church’s screens. One M
 
 [Invite people](/display/people), and choose what each may do.
 
+[Set up lobby screens](/display/lobby-screens) goes through all of it in one page, for a first screen.
+
 On a Sunday, screens can [follow the service in Lumora Present](/display/follow-present) by themselves.
 
 ## What you can build on

@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/2j2xrtta42uim.css","style"]
+:HL["/_next/static/chunks/0egojchys-_md.css","style"]
 :HL["/icons/present.png","image"]
 :HL["/icons/live.png","image"]
 :HL["/icons/watch.png","image"]
@@ -8,4 +8,4 @@
 :HL["/icons/platform.png","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"platform/api/exports/get","s":["md","search.json","watch-api.json"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"1WCubz8cv8J_laPbnD4nF","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"hDgi97JQuWmvXNdw_zz8Y","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
