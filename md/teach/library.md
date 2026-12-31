@@ -22,6 +22,10 @@ Hold a finger on a notebook and choose **Add to Favourites**. Favourites stand a
 
 The same menu has **Rename** and **Delete**. A deleted notebook can’t be brought back.
 
+## Teaching and personal
+
+Once you have a [personal notebook](/teach/personal), **All**, **Teaching** and **Personal** are beside the search field. Personal notebooks have a shelf of their own under **All**.
+
 ## Open a notebook from somewhere else
 
 Touch a notebook in the Files app, or one that came by AirDrop or Mail, and it opens in Teach. In the library, **A PDF or Picture › From Files** takes a notebook too, also in a zip.

@@ -4,7 +4,7 @@ A notebook is a folder of ordinary files. With this description and a JSON parse
 
 The church owns its notebooks, so nothing in one needs this app to be understood. And a notebook changed on two devices has to come back together with no ink lost, so [everything in it merges by a written rule](/teach/merging).
 
-This is format version 4. Version 2 added typed text and pictures on a page, version 3 covers, and version 4 links between pages and the speaker’s own notes. A notebook is written as the lowest version that has what is in it: one of ink alone is still version 1.
+This is format version 6. Version 2 added typed text and pictures on a page, version 3 covers, version 4 links between pages and the speaker’s own notes, version 5 recordings, and version 6 [personal notebooks](#personal). A notebook is written as the lowest version that has what is in it: one of ink alone is still version 1.
 
 ## The folder
 
@@ -66,10 +66,13 @@ format that has everything in the file. `page.json` and `ink.json` have not chan
 `4` if there is a link. `notes.json` came with version 4 and says `4`.
 The manifest says the highest that any page’s `objects.json` does, and `1` if no page has one. Notes
 do not raise it: a program that does not know `notes.json` leaves the file as it is and shows the
-page as it should be, so it has no need to refuse the notebook. So
+page as it should be, so it has no need to refuse the notebook. The files of a recording came with
+version 5 and say `5`, and do not raise the manifest either, for the same reason. The manifest of a
+[personal notebook](#personal) says `6`, whatever is on its pages, and is the only file that does. So
 an app that knows only version 1 opens a notebook of ink alone, and refuses one it would show with
 things missing; and one that knows only version 2 refuses a notebook with covers, which it would
-otherwise show with what they hide in plain view. Once the last cover is removed it can open the
+otherwise show with what they hide in plain view. One that does not know version 6 refuses a personal
+notebook, which it would otherwise show to the room. Once the last cover is removed it can open the
 notebook again. A reader must refuse a file whose `formatVersion`
 is greater than the newest it knows, and say so plainly: the notebook was saved by a newer
 version of the app. It must not guess. Check the version before reading anything else in the
@@ -85,13 +88,20 @@ new version. See [Changing the format](/teach/notebook-files#changing-the-format
 | Key | Value |
 |---|---|
 | `format` | `"xyz.lumorahq.teach.notebook"`. It says what the file is. Earlier versions of Teach wrote `"org.lumora.teach.notebook"`, so a reader should take either. |
-| `formatVersion` | `4` if there is a link on any page, otherwise `3` if there is a cover, otherwise `2` if any page has an `objects.json`, otherwise `1`. Required. |
+| `formatVersion` | `6` if the notebook is [personal](#personal), otherwise `4` if there is a link on any page, otherwise `3` if there is a cover, otherwise `2` if any page has an `objects.json`, otherwise `1`. Required. |
 | `id` | The notebook’s id. Required. |
 | `title` | The notebook’s title. Empty if missing. |
 | `titleModified` | When the title was last changed. |
+| `kind` | What the notebook is for: `"teaching"` or `"personal"`. See [Personal notebooks](#personal). `"teaching"` if missing. |
+| `kindModified` | When the kind was last changed. |
 | `created` | When the notebook was made. |
 | `pages` | The pages: a list of objects, described below. |
 | `removedPages` | The pages that were erased: a list of objects, described below. |
+
+<a id="personal"></a>**Personal notebooks.** One whose `kind` is `"personal"` is the writer’s own, for study and prayer.
+A program must never show it on any screen but the writer’s: not on a projector, not in Lumora Present, and not to people
+who edit a notebook together. A `kind` that a program does not know is to be treated as `"personal"`, as the safe
+mistake to make.
 
 An entry in `pages`:
 
@@ -147,6 +157,6 @@ know when it saves the file again.
 
 Anything else needs a new `formatVersion`: a new tool or paper pattern, a new kind of object or
 of file a page cannot be shown without, a change to what an existing key means. That is why text
-and pictures made version 2, covers version 3, and links version 4. An app that sees a
+and pictures made version 2, covers version 3, links version 4, and personal notebooks version 6. Notes and recordings have version numbers of their own files only, because an app that leaves those files alone does no harm. An app that sees a
 version newer than it knows refuses the notebook and asks to be updated, which is what keeps an
 old app from damaging a new notebook.

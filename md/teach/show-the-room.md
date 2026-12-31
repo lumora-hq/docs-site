@@ -19,9 +19,13 @@ If not, Teach puts everything but the page away while the screen is mirrored:
 - **To put them away,** touch that button. They also go by themselves about two seconds after you write.
 - **Your notes and the producer’s messages** stay hidden the whole time, and covers are solid for you too.
 
-The room can still see your list of notebooks, anything you open over the page, such as **More**, and notifications. Open your notebook before you start mirroring, and turn on Do Not Disturb.
+The room can still see your list of notebooks, without the names and pages of [personal ones](/teach/personal). It also sees anything you open over the page, such as **More**, and notifications. Open your notebook before you start mirroring, and turn on Do Not Disturb.
 
 Teach cannot tell mirroring from a screen recording or a shared screen in a call, so it does the same then.
+
+## If the button says Screen Shows Nothing
+
+The notebook you have open is [personal](/teach/personal), so the room’s screen is black. Open a teaching notebook and the room sees its page.
 
 ## Look ahead without the room
 

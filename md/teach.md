@@ -8,7 +8,7 @@ Teach is for handwritten notes, PDFs and whiteboards on an iPad, an iPhone or a 
 
 ![Teach’s library on an iPad: a search field, the notebook used last at the left, six ways to start a new one at the right, then the folders and the other notebooks.](/shots/teach/library.webp)
 
-Under **Start With** there is a blank page, a blackboard, three points, a Bible passage, and a PDF or picture. **Your Templates** has pages you saved for using again. **New** starts with a blank page.
+Under **Start With** there is a blank page, a blackboard, three points, a Bible passage, and a PDF or picture. **Your Templates** has pages you saved for using again. **New** asks whether the notebook is for teaching or [for yourself](/teach/personal), and which paper it starts with.
 
 As the notebooks add up, [search, folders and favourites](/teach/library) keep them in order.
 
@@ -38,7 +38,7 @@ The three dots open **More**, which has six groups:
 
 ![The More menu in Teach on an iPad, over a page of notes: Page, Notebook, Room, Only for You, View and Drawing, and Help, each with a few words about what is in it.](/shots/teach/more.webp)
 
-While the screen is locked, **Notebook** and **Help** are put away.
+While the screen is locked, **Notebook** and **Help** are put away. A [personal notebook](/teach/personal) has no **Room** and no **Only for You**.
 
 ## Speak from it
 
