@@ -25,7 +25,7 @@ Teach cannot tell mirroring from a screen recording or a shared screen in a call
 
 ## Look ahead without the room
 
-Touch **Live** to hold the room on this page. The button says **Held**, and you can turn pages and write. Touch it again to show the room where you are now.
+Touch **Live** to hold the room on this page. The button says **Held**, and you can turn pages and write. Touch it again to show the room where you are now. On a Mac you can also do this from [the menu bar](/teach/menu-bar).
 
 ## Cover part of a page
 

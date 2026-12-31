@@ -23,6 +23,8 @@ The mouse or the trackpad draws.
 
 **Show the Room** opens a window that has the page and nothing else. If a second display is connected, the window fills it.
 
+While another app is in front, turn the page and hold the room from [the menu bar](/teach/menu-bar).
+
 ![Teach’s library in a window on a Mac, with the notebook used last, the ways to start a new one, folders and notebooks.](/shots/teach/mac-library.webp)
 
 Shortcuts:
