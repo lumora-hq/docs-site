@@ -88,7 +88,7 @@ On an iPad, only the pencil draws at first. Open **More › View and Drawing** a
 
 **My buttons are gone**
 
-If you hid the toolbars, touch the last button at the top right to bring them back. If the screen is locked, touch the lock and hold **Hold to Unlock**.
+If you hid the toolbars, touch the last button at the top right to bring them back. If there is only a short line at the top, touch it, then **Show Toolbars**. If the screen is locked, touch the lock and hold **Hold to Unlock**.
 
 **My ink reaches the room late**
 

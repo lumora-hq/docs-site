@@ -24,6 +24,8 @@ The timer needs no Lumora Present. If the producer runs a timer there, you see b
 
 Choose **More › View and Drawing › Hide Toolbars**. The page fills the screen, with a bar above it for the time, your notes, **Focus** and what the room sees. The pencil button brings up the pens, and the button beside it brings the toolbars back.
 
+To put that bar away as well, go [distraction-free](/teach/distraction-free).
+
 ![Teach without its toolbars: large figures for the time left, and beside them Notes, Focus, Live and two round buttons. The page fills the rest of the screen.](/shots/teach/stage.webp)
 
 ## Keep a stray hand from closing it

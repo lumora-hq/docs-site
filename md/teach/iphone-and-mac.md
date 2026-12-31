@@ -40,6 +40,7 @@ Shortcuts:
 | Hold the room, or let it follow again | ⇧⌘H |
 | Open or close the room’s window | ⇧⌘R |
 | Fit the page, zoom in, zoom out | ⌘0, ⌘+, ⌘− |
+| [Distraction-free](/teach/distraction-free), on or off | ⇧⌘F |
 
 They also work on an iPad with a keyboard, except the one for the room’s window.
 

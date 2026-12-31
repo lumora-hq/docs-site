@@ -33,7 +33,7 @@ The three dots open **More**, which has six groups:
 | **Notebook** | Rename, share, make a handout, slides from pages |
 | **Room** | Room preview, zoom, delay, Lumora Present |
 | **Only for You** | Notes, timer, recording |
-| **View and Drawing** | Hide the toolbars, thumbnails, drawing with a finger |
+| **View and Drawing** | Hide the toolbars, [distraction-free](/teach/distraction-free), thumbnails, drawing with a finger |
 | **Help** | These pages, and about Teach |
 
 ![The More menu in Teach on an iPad, over a page of notes: Page, Notebook, Room, Only for You, View and Drawing, and Help, each with a few words about what is in it.](/shots/teach/more.webp)
