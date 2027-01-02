@@ -1,6 +1,6 @@
 # Find and sort your notebooks
 
-Search, folders and favourites in the library, a copy of everything, and what to do when there are two copies of a notebook.
+Search, names, folders and favourites in the library, a copy of everything, and what to do when there are two copies of a notebook.
 
 ## Search
 
@@ -12,6 +12,18 @@ To find a subject rather than a word, use [Ask My Sermons](/teach/ask-my-sermons
 
 ![A search in Teach’s library: the word home was typed, and under it are the pages where it is found, each with a small picture and where the word is.](/shots/teach/search.webp)
 
+## Rename a notebook
+
+A new notebook is named after the day you start it. To change that, open it and touch its name at the top left. Type the new name, then press Return or touch anywhere else to keep it. Your first touch on the page only closes the field, and leaves no ink.
+
+With a keyboard, **Esc** brings the old name back. So does leaving the field empty.
+
+- **On an iPhone,** touching the name opens **Rename Notebook**. Type the name there and touch **Save**.
+- **If there is no name at the top,** as on an iPad held upright, choose **More › Notebook › Rename**.
+- **From the library,** hold a finger on the notebook and choose **Rename**.
+
+While the screen is locked, the name can’t be changed.
+
 ## Folders
 
 Touch **New Folder** and give it a name. To move a notebook, hold a finger on it, choose **Move to a Folder** and pick the folder. A folder can have folders in it. A notebook that you start inside a folder stays there.
@@ -22,7 +34,7 @@ The folders are ordinary folders in Teach’s own folder in the Files app, so yo
 
 Hold a finger on a notebook and choose **Add to Favourites**. Favourites stand above the folders, wherever the notebook is kept.
 
-The same menu has **Rename** and **Delete**. A deleted notebook can’t be brought back.
+The same menu has **Delete**. A deleted notebook can’t be brought back.
 
 ## A copy of everything
 

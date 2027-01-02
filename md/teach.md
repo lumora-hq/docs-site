@@ -12,14 +12,17 @@ Under **Start With** there is a blank page, a blackboard, three points, a Bible 
 
 If you would rather type, touch **A Sermon**. [Typed sermons](/teach/sermons) have parts, Bible passages and notes of their own, and Teach can [check them](/teach/check-a-sermon), [listen for verses](/teach/listen-for-verses) while you preach, and [caption what you say](/teach/captions).
 
+A new notebook has the day as its name. Touch the name at the top left to [change it](/teach/library#rename-a-notebook).
+
 As the notebooks add up, [search, folders and favourites](/teach/library) keep them in order.
 
 ## Write
 
 - **Pen** opens the pens, the colours and three thicknesses.
-- **Highlight**, **Erase** and **Select** are beside it.
+- **Shapes** draws [straight lines, circles and boxes](/teach/shapes) from a rough stroke. On a phone it is among the pens.
+- **Highlight**, **Erase** and **Select** are beside them.
 - **Add** puts in [text, a Bible passage, a picture, a cover, a link](/teach/on-the-page) or another page.
-- Rest at the end of a line, an arrow, a circle or a box, and it is tidied for you.
+- With any pen, rest at the end of a line, an arrow, a circle or a box, and [it is tidied for you](/teach/shapes#with-any-pen).
 
 On an iPad without a pencil, open **More** (the three dots), choose **View and Drawing** and switch on **Draw with Finger**. [On an iPhone and a Mac](/teach/iphone-and-mac) a finger or the mouse draws from the start.
 
