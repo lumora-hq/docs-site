@@ -1,6 +1,6 @@
 # Get to know Teach
 
-Teach is for handwritten notes, PDFs and whiteboards on an iPad, an iPhone or a Mac. The speaker writes, and the room sees a clean copy of the page.
+Teach is for handwritten notes, typed sermons, PDFs and whiteboards on an iPad, an iPhone or a Mac. The speaker writes, and the room sees a clean copy of the page.
 
 ![A page in Teach on an iPad: handwritten notes on Psalm 23 beside a drawing of hills and a path, a red edge round the page, tools along the top and small pictures of the pages below.](/shots/teach/editor.webp)
 
@@ -9,6 +9,8 @@ Teach is for handwritten notes, PDFs and whiteboards on an iPad, an iPhone or a 
 ![Teach’s library on an iPad: a search field, the notebook used last at the left, six ways to start a new one at the right, then the folders and the other notebooks.](/shots/teach/library.webp)
 
 Under **Start With** there is a blank page, a blackboard, three points, a Bible passage, and a PDF or picture. **Your Templates** has pages you saved for using again. **New** asks whether the notebook is for teaching or [for yourself](/teach/personal), and which paper it starts with.
+
+If you would rather type, touch **A Sermon**. [Typed sermons](/teach/sermons) have parts, Bible passages and notes of their own, and Teach can [check them](/teach/check-a-sermon), [listen for verses](/teach/listen-for-verses) while you preach, and [caption what you say](/teach/captions).
 
 As the notebooks add up, [search, folders and favourites](/teach/library) keep them in order.
 
@@ -52,7 +54,7 @@ While the screen is locked, **Notebook** and **Help** are put away. A [personal 
 
 ## Where notebooks are kept
 
-They are ordinary files on your own device, and work without the internet. There is no account. [Their format is described here](/teach/notebook-files), so other software can read them too.
+They are ordinary files on your own device, and work without the internet. There is no account, and no copy anywhere else unless you make one: [export your library](/teach/export-and-import) now and then. [Their format is described here](/teach/notebook-files), so other software can read them too.
 
 ## What you need
 

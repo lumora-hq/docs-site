@@ -4,6 +4,8 @@ Have an outline and questions for small groups drafted from your pages, check th
 
 Teach can draft a handout from your own pages: an outline, questions for small groups, or both. You read and correct it before anybody else sees it.
 
+This is for handwritten pages. A typed sermon has [a handout of its own](/teach/share-a-sermon#a-handout-to-fill-in), with words to fill in, and needs no download.
+
 ## Make one
 
 **Choose the pages**

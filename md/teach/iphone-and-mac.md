@@ -54,6 +54,8 @@ They also work on an iPad with a keyboard, except the one for the room’s windo
 
 There is no Lumora cloud. Send the notebook with AirDrop, or keep it in a folder that iCloud Drive or another service syncs, and open it from there. If it was changed in two places, Teach [brings the copies together](/teach/library#open-a-notebook-from-somewhere-else).
 
+To move everything at once, [export your library](/teach/export-and-import) and import the file on the other device.
+
 **Not tried yet**
 
 Teach has run in the iPhone simulator and on a Mac with one display. A real iPhone, and a second display on a Mac, are still to be tried.

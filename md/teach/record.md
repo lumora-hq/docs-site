@@ -4,6 +4,8 @@ Record a talk with its ink, touch a word on the page to hear what you said as yo
 
 Teach can record you while you write. Afterwards, touch any ink on the page and you hear what was said at that moment.
 
+This page is about notebooks. To keep a recording of a typed sermon, see [Listen for verses](/teach/listen-for-verses#keep-the-recording).
+
 ## Record
 
 **Start**

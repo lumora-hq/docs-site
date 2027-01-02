@@ -6,6 +6,8 @@ Write your message by hand, keep a few notes for yourself, and let the room see 
 
 It is an early version, and hasn’t been used for a Sunday message. It has hardly been tried with a real projector. This guide shows how it works today: rehearse with your own screen before you rely on it.
 
+If you type your sermons, see [Preach a sermon](/teach/preach-a-sermon) instead.
+
 ## What you’ll have at the end
 
 ![Teach on an iPad: Psalm 23 with words marked by hand, five of them under a see-through cover. Beside the page are the speaker’s typed notes and a small picture of the next page.](/shots/teach/notes.webp)
